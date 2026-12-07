@@ -7,6 +7,8 @@
  *   Metrics page, "Your meetings" tab, after real use. Sample runs never count.
  * - Shots without `image` are still to capture (Jira and Azure DevOps need the demo accounts).
  * - `demo` is left out until the video is recorded (script: docs/demo-script.md).
+ * - Live demo (fictional meetings, no Claude calls): https://meeting-to-backlog.vercel.app/
+ *   Code: https://github.com/daniamoralesperea/meeting-to-backlog
  */
 export const meetingToBacklog = {
   slug: "meeting-to-backlog",

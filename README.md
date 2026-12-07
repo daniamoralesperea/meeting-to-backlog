@@ -4,7 +4,7 @@ Turn a stakeholder meeting transcript into backlog-ready user stories. Claude dr
 
 ![Review screen: story editor next to the transcript evidence](docs/screenshots/review-screen.png)
 
-**Live demo:** three fictional meetings that Claude already drafted. Review, edit, approve and export the stories in your browser. The demo makes no Claude calls and sends nothing anywhere. To run it on your own transcripts, follow the [quick start](#quick-start).
+**[Live demo](https://meeting-to-backlog.vercel.app/):** three fictional meetings that Claude already drafted. Review, edit, approve and export the stories in your browser. The demo makes no Claude calls and sends nothing anywhere. To run it on your own transcripts, follow the [quick start](#quick-start).
 
 ## What it does
 
