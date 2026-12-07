@@ -7,6 +7,7 @@ import { isEdited } from "@/lib/extraction/review";
 import { meetingTitle } from "@/lib/format";
 import type { ReviewStory, Session } from "@/lib/session/types";
 import { toStoryUpdates } from "@/lib/session/updates";
+import { useMediaQuery } from "@/lib/use-media-query";
 import { type Evidence, EvidencePanel } from "./EvidencePanel";
 import { QuestionsTab } from "./QuestionsTab";
 import { RequirementsTab } from "./RequirementsTab";
@@ -22,11 +23,12 @@ function storyEvidence(story: ReviewStory): Evidence {
 }
 
 /** Deep links: ?story=US-04 opens that story, ?tab=questions opens a tab. This screen only renders in the browser. */
-function initialView(stories: ReviewStory[]): { tab: Tab; story: ReviewStory | undefined } {
+function initialView(stories: ReviewStory[]): { tab: Tab; story: ReviewStory | undefined; linked: boolean } {
   const params = new URLSearchParams(window.location.search);
   const tabParam = params.get("tab");
   const tab: Tab = tabParam === "requirements" || tabParam === "questions" ? tabParam : "stories";
-  return { tab, story: stories.find((s) => s.id === params.get("story")) ?? stories[0] };
+  const linked = stories.find((s) => s.id === params.get("story"));
+  return { tab, story: linked ?? stories[0], linked: Boolean(linked) };
 }
 
 export function ReviewScreen({ initial }: { initial: Session }) {
@@ -53,6 +55,12 @@ export function ReviewScreen({ initial }: { initial: Session }) {
   // Counts reviewer changes. Saving only after a change means a remount never overwrites saved decisions.
   const [revision, setRevision] = useState(0);
   const editorScroll = useRef<HTMLDivElement>(null);
+  // Phones and small tablets get one column: the story list, then one story at a time,
+  // and the transcript evidence below the story or in a bottom sheet.
+  const desktop = useMediaQuery("(min-width: 1024px)");
+  const [storyOpen, setStoryOpen] = useState(view.linked);
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const contentTop = useRef<HTMLDivElement>(null);
 
   const selected = stories.find((s) => s.id === selectedId) ?? null;
 
@@ -91,11 +99,32 @@ export function ReviewScreen({ initial }: { initial: Session }) {
       setSelectedId(id);
       setTab("stories");
       setEvidence(storyEvidence(story));
+      setStoryOpen(true);
+      setSheetOpen(false);
       // Start each story at the top, not where the reviewer left the previous one.
       editorScroll.current?.scrollTo({ top: 0 });
+      if (!window.matchMedia("(min-width: 1024px)").matches) contentTop.current?.scrollIntoView({ block: "start" });
     },
     [stories],
   );
+
+  const showEvidence = useCallback(
+    (next: Evidence) => {
+      setEvidence(next);
+      if (!desktop) setSheetOpen(true);
+    },
+    [desktop],
+  );
+
+  // Keep the page behind the mobile evidence sheet from scrolling.
+  useEffect(() => {
+    if (!sheetOpen || desktop) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [sheetOpen, desktop]);
 
   const move = useCallback(
     (step: number) => {
@@ -146,6 +175,7 @@ export function ReviewScreen({ initial }: { initial: Session }) {
   }, [stories]);
 
   function showBlocker(id: string) {
+    setSheetOpen(false);
     setTab("questions");
     setHighlightId(id);
     setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "center" }), 50);
@@ -195,141 +225,214 @@ export function ReviewScreen({ initial }: { initial: Session }) {
   }
 
   const reviewed = stories.length - counts.pending;
+  const riskCount = extraction.openQuestions.length + extraction.contradictions.length + extraction.assumptions.length;
   const tabs: [Tab, string][] = [
     ["stories", `Stories (${stories.length})`],
     ["requirements", `Requirements (${extraction.requirements.length})`],
-    ["questions", `Questions & risks (${extraction.openQuestions.length + extraction.contradictions.length + extraction.assumptions.length})`],
+    ["questions", desktop ? `Questions & risks (${riskCount})` : `Questions (${riskCount})`],
   ];
 
   return (
-    <div className="mx-auto flex h-[calc(100vh-3.5rem)] max-w-7xl flex-col px-6 py-5">
-      <header className="flex flex-wrap items-start justify-between gap-4">
+    <div className="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6 lg:h-[calc(100vh-3.5rem-1px)] lg:py-5">
+      <header className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between lg:gap-4">
         <div className="min-w-0">
           <p className="text-xs text-muted">
             {session.transcript.sourceName}
             {session.isSample && " · Fictional sample"}
             {session.run && ` · Drafted by ${session.run.model} in ${Math.round(session.run.durationMs / 1000)}s`}
           </p>
-          <h1 className="mt-0.5 truncate text-xl font-semibold tracking-tight">{meetingTitle(session)}</h1>
+          <h1 className="mt-0.5 text-lg font-semibold leading-snug tracking-tight lg:truncate lg:text-xl">{meetingTitle(session)}</h1>
           <p className={`mt-1 max-w-3xl text-sm text-muted ${summaryOpen ? "" : "line-clamp-2"}`}>{extraction.meetingSummary}</p>
           <button onClick={() => setSummaryOpen((v) => !v)} className="mt-0.5 text-xs font-medium text-accent hover:underline">
             {summaryOpen ? "Show less" : "Show full summary"}
           </button>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs text-muted" aria-live="polite">
-            {saveState === "saving"
-              ? "Saving…"
-              : saveState === "error"
-                ? "Not saved"
-                : DEMO_MODE
-                  ? "Changes stay in this browser"
-                  : "All changes saved"}
-          </span>
-          {DEMO_MODE && (
-            <button onClick={resetDemo} className="rounded-md px-2 py-2 text-sm text-muted hover:text-foreground">
-              Reset
-            </button>
-          )}
-          <div className="relative">
-            <button onClick={() => setExportMenu((v) => !v)} className="rounded-md border border-line bg-surface px-3 py-2 text-sm font-medium">
-              Export ▾
-            </button>
-            {exportMenu && (
-              <div className="absolute right-0 z-10 mt-1 w-52 rounded-lg border border-line bg-surface p-1 shadow-lg">
-                {(
-                  [
-                    ["csv-jira", "CSV for Jira import"],
-                    ["csv-azure-devops", "CSV for Azure DevOps"],
-                    ["markdown", "Markdown report"],
-                  ] as const
-                ).map(([format, label]) => (
-                  <button key={format} onClick={() => exportFile(format)} className="block w-full rounded px-3 py-2 text-left text-sm hover:bg-background">
-                    {label}
-                  </button>
-                ))}
-              </div>
+        <div className="flex flex-col-reverse gap-2 sm:flex-row sm:items-center">
+          <div className="flex items-center justify-between gap-2 sm:justify-start">
+            <span className="text-xs text-muted sm:whitespace-nowrap" aria-live="polite">
+              {saveState === "saving"
+                ? "Saving…"
+                : saveState === "error"
+                  ? "Not saved"
+                  : DEMO_MODE
+                    ? "Changes stay in this browser"
+                    : "All changes saved"}
+            </span>
+            {DEMO_MODE && (
+              <button onClick={resetDemo} className="rounded-md px-2 py-2 text-sm text-muted hover:text-foreground">
+                Reset
+              </button>
             )}
+          </div>
+          <div className="flex gap-2">
+            <div className="relative">
+              <button onClick={() => setExportMenu((v) => !v)} className="whitespace-nowrap rounded-md border border-line bg-surface px-3 py-2 text-sm font-medium">
+                Export ▾
+              </button>
+              {exportMenu && <div aria-hidden className="fixed inset-0 z-[5]" onClick={() => setExportMenu(false)} />}
+              {exportMenu && (
+                <div className="absolute left-0 z-10 mt-1 w-52 rounded-lg border border-line bg-surface p-1 shadow-lg sm:left-auto sm:right-0">
+                  {(
+                    [
+                      ["csv-jira", "CSV for Jira import"],
+                      ["csv-azure-devops", "CSV for Azure DevOps"],
+                      ["markdown", "Markdown report"],
+                    ] as const
+                  ).map(([format, label]) => (
+                    <button key={format} onClick={() => exportFile(format)} className="block w-full rounded px-3 py-2 text-left text-sm hover:bg-background">
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              )}
           </div>
           <button
             onClick={() => setSending(true)}
             disabled={counts.approved === 0}
-            className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
+            className="flex-1 whitespace-nowrap rounded-md bg-accent px-4 py-2 text-sm font-medium text-white disabled:opacity-40 sm:flex-none"
           >
             Send {counts.approved} to backlog
           </button>
+          </div>
         </div>
       </header>
 
-      <div className="mt-4 flex items-center gap-4">
-        <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-line" aria-hidden>
+      <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+        <div className="h-1.5 overflow-hidden rounded-full bg-line sm:flex-1" aria-hidden>
           <div className="flex h-full">
             <div className="bg-approve" style={{ width: `${(counts.approved / Math.max(stories.length, 1)) * 100}%` }} />
             <div className="bg-discard" style={{ width: `${(counts.discarded / Math.max(stories.length, 1)) * 100}%` }} />
           </div>
         </div>
-        <p className="shrink-0 text-xs text-muted">
+        <p className="text-xs text-muted sm:shrink-0">
           {reviewed}/{stories.length} reviewed · {counts.approved} approved ({counts.approvedEdited} edited) · {counts.discarded} discarded
         </p>
       </div>
 
-      <div role="tablist" className="mt-4 flex gap-1 border-b border-line">
+      <div ref={contentTop} role="tablist" className="-mx-4 mt-4 flex scroll-mt-16 gap-1 overflow-x-auto border-b border-line px-4 sm:mx-0 sm:px-0">
         {tabs.map(([value, label]) => (
           <button
             key={value}
             role="tab"
             aria-selected={tab === value}
             onClick={() => setTab(value)}
-            className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${tab === value ? "border-accent" : "border-transparent text-muted hover:text-foreground"}`}
+            className={`-mb-px shrink-0 whitespace-nowrap border-b-2 px-2.5 py-2 text-sm font-medium sm:px-3 ${tab === value ? "border-accent" : "border-transparent text-muted hover:text-foreground"}`}
           >
             {label}
           </button>
         ))}
       </div>
 
-      <div
-        className={`mt-4 grid min-h-0 flex-1 gap-4 ${
-          tab === "stories" ? "grid-cols-[280px_minmax(0,1fr)_minmax(320px,400px)]" : "grid-cols-[minmax(0,1fr)_minmax(320px,400px)]"
-        }`}
-      >
-        {tab === "stories" && (
-          <>
-            <div className="min-h-0 overflow-y-auto pr-1">
-              <StoryList stories={stories} selectedId={selectedId} onSelect={select} />
+      {desktop ? (
+        <div
+          className={`mt-4 grid min-h-0 flex-1 gap-4 ${
+            tab === "stories" ? "grid-cols-[280px_minmax(0,1fr)_minmax(320px,400px)]" : "grid-cols-[minmax(0,1fr)_minmax(320px,400px)]"
+          }`}
+        >
+          {tab === "stories" && (
+            <>
+              <div className="min-h-0 overflow-y-auto pr-1">
+                <StoryList stories={stories} selectedId={selectedId} onSelect={select} />
+              </div>
+              <div ref={editorScroll} className="min-h-0 overflow-y-auto">
+                {selected ? (
+                  <StoryEditor
+                    story={selected}
+                    onChange={(patch) => updateStory(selected.id, patch)}
+                    onDecision={decide}
+                    onShowBlocker={showBlocker}
+                  />
+                ) : (
+                  <p className="text-muted">No stories were drafted for this meeting.</p>
+                )}
+              </div>
+            </>
+          )}
+          {tab === "requirements" && (
+            <div className="min-h-0 overflow-y-auto">
+              <RequirementsTab extraction={extraction} onEvidence={setEvidence} />
             </div>
-            <div ref={editorScroll} className="min-h-0 overflow-y-auto">
-              {selected ? (
+          )}
+          {tab === "questions" && (
+            <div className="min-h-0 overflow-y-auto">
+              <QuestionsTab
+                extraction={extraction}
+                highlightId={highlightId}
+                onEvidence={setEvidence}
+                onOpenStory={select}
+                onCopy={copyFollowUp}
+                copied={copied}
+              />
+            </div>
+          )}
+          <EvidencePanel transcript={session.transcript} evidence={evidence} />
+        </div>
+      ) : (
+        <div className="mt-4 space-y-4">
+          {tab === "stories" &&
+            (storyOpen && selected ? (
+              <>
+                <div className="flex items-center justify-between gap-3">
+                  <button onClick={() => setStoryOpen(false)} className="text-sm font-medium text-accent">
+                    ← All stories
+                  </button>
+                  <div className="flex items-center gap-1 text-xs text-muted">
+                    <button onClick={() => move(-1)} aria-label="Previous story" className="rounded-md border border-line px-3 py-1.5 text-sm">
+                      ‹
+                    </button>
+                    <span className="px-1">
+                      {stories.indexOf(selected) + 1} of {stories.length}
+                    </span>
+                    <button onClick={() => move(1)} aria-label="Next story" className="rounded-md border border-line px-3 py-1.5 text-sm">
+                      ›
+                    </button>
+                  </div>
+                </div>
                 <StoryEditor
                   story={selected}
                   onChange={(patch) => updateStory(selected.id, patch)}
                   onDecision={decide}
                   onShowBlocker={showBlocker}
                 />
-              ) : (
-                <p className="text-muted">No stories were drafted for this meeting.</p>
-              )}
-            </div>
-          </>
-        )}
-        {tab === "requirements" && (
-          <div className="min-h-0 overflow-y-auto">
-            <RequirementsTab extraction={extraction} onEvidence={setEvidence} />
-          </div>
-        )}
-        {tab === "questions" && (
-          <div className="min-h-0 overflow-y-auto">
+                <EvidencePanel transcript={session.transcript} evidence={evidence} className="h-[70vh]" />
+              </>
+            ) : stories.length > 0 ? (
+              <StoryList stories={stories} selectedId={selectedId} onSelect={select} />
+            ) : (
+              <p className="text-muted">No stories were drafted for this meeting.</p>
+            ))}
+          {tab === "requirements" && <RequirementsTab extraction={extraction} onEvidence={showEvidence} />}
+          {tab === "questions" && (
             <QuestionsTab
               extraction={extraction}
               highlightId={highlightId}
-              onEvidence={setEvidence}
+              onEvidence={showEvidence}
               onOpenStory={select}
               onCopy={copyFollowUp}
               copied={copied}
             />
+          )}
+        </div>
+      )}
+
+      {!desktop && sheetOpen && tab !== "stories" && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Transcript evidence"
+          className="fixed inset-0 z-40 flex flex-col justify-end bg-black/30"
+          onClick={() => setSheetOpen(false)}
+        >
+          <div className="h-[75vh]" onClick={(e) => e.stopPropagation()}>
+            <EvidencePanel
+              transcript={session.transcript}
+              evidence={evidence}
+              onClose={() => setSheetOpen(false)}
+              className="h-full rounded-b-none border-x-0 border-b-0 shadow-xl"
+            />
           </div>
-        )}
-        <EvidencePanel transcript={session.transcript} evidence={evidence} />
-      </div>
+        </div>
+      )}
 
       {sending && (
         <SendDialog

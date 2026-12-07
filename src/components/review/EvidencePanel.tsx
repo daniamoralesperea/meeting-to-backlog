@@ -40,7 +40,18 @@ function highlight(text: string, quote: string) {
   return out;
 }
 
-export function EvidencePanel({ transcript, evidence }: { transcript: Transcript; evidence: Evidence | null }) {
+export function EvidencePanel({
+  transcript,
+  evidence,
+  className = "",
+  onClose,
+}: {
+  transcript: Transcript;
+  evidence: Evidence | null;
+  className?: string;
+  /** Shows a close button, for the mobile bottom sheet. */
+  onClose?: () => void;
+}) {
   const listRef = useRef<HTMLOListElement>(null);
   const first = evidence?.segmentIds[0];
 
@@ -53,10 +64,17 @@ export function EvidencePanel({ transcript, evidence }: { transcript: Transcript
   }, [first, evidence?.quote]);
 
   return (
-    <section aria-label="Transcript evidence" className="flex min-h-0 flex-col rounded-xl border border-line bg-surface">
-      <div className="border-b border-line px-4 py-3">
-        <h2 className="text-sm font-semibold">Evidence</h2>
-        <p className="mt-0.5 truncate text-xs text-muted">{evidence ? evidence.label : "Select an item to see where it came from."}</p>
+    <section aria-label="Transcript evidence" className={`flex min-h-0 flex-col rounded-xl border border-line bg-surface ${className}`}>
+      <div className="flex items-start justify-between gap-3 border-b border-line px-4 py-3">
+        <div className="min-w-0">
+          <h2 className="text-sm font-semibold">Evidence</h2>
+          <p className="mt-0.5 truncate text-xs text-muted">{evidence ? evidence.label : "Select an item to see where it came from."}</p>
+        </div>
+        {onClose && (
+          <button onClick={onClose} aria-label="Close evidence" className="-m-2 p-2 text-muted hover:text-foreground">
+            ✕
+          </button>
+        )}
       </div>
       <ol ref={listRef} className="min-h-0 flex-1 space-y-1 overflow-y-auto p-3 text-sm">
         {transcript.segments.map((s) => {

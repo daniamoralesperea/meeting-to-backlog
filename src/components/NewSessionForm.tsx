@@ -127,7 +127,7 @@ export function NewSessionForm({ driveConfigured }: { driveConfigured: boolean }
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Discovery session, Nov 17"
-                  className="mt-1 w-full rounded-md border border-line px-3 py-2"
+                  className="mt-1 w-full rounded-md border border-line px-3 py-2 text-base sm:text-sm"
                 />
               </label>
               <label className="block text-sm">
@@ -137,7 +137,7 @@ export function NewSessionForm({ driveConfigured }: { driveConfigured: boolean }
                   onChange={(e) => setText(e.target.value)}
                   rows={10}
                   placeholder={"Dana Whitfield: We found out about the overrun three months late.\nMarcus Oyelaran: I want a warning before I'm in trouble."}
-                  className="mt-1 w-full rounded-md border border-line px-3 py-2 font-mono text-sm"
+                  className="mt-1 w-full rounded-md border border-line px-3 py-2 font-mono text-base sm:text-sm"
                 />
               </label>
             </div>

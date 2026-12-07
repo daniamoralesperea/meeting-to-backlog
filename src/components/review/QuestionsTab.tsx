@@ -41,11 +41,11 @@ export function QuestionsTab({
 
   return (
     <div className="space-y-8">
-      <div className="flex items-center justify-between rounded-lg bg-accent-soft px-4 py-3">
+      <div className="flex flex-col gap-3 rounded-lg bg-accent-soft px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm">
           {extraction.openQuestions.length} questions and {extraction.contradictions.length} decisions to take back to stakeholders.
         </p>
-        <button onClick={onCopy} className="rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-white">
+        <button onClick={onCopy} className="shrink-0 rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-white">
           {copied ? "Copied" : "Copy follow-up email"}
         </button>
       </div>

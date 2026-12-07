@@ -13,7 +13,10 @@ const INVEST_LABEL = {
   unclear_value: "Value unclear",
 };
 
-const field = "w-full rounded-md border border-line bg-surface px-3 py-2 text-sm leading-relaxed focus:border-accent";
+// 16px text on phones so iOS Safari does not zoom in when a field gets focus.
+const field = "w-full rounded-md border border-line bg-surface px-3 py-2 text-base leading-relaxed focus:border-accent sm:text-sm";
+// Text areas grow with their content where the browser supports it, so long criteria are never cut off.
+const area = `${field} field-sizing-content`;
 
 export function StoryEditor({
   story,
@@ -33,7 +36,7 @@ export function StoryEditor({
 
   return (
     <article aria-label={`Story ${story.id}`} className="rounded-xl border border-line bg-surface">
-      <header className="border-b border-line p-5">
+      <header className="border-b border-line p-4 sm:p-5">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-mono text-xs text-muted">{story.id}</span>
           <QuoteBadge status={story.quoteCheck.status} />
@@ -50,11 +53,11 @@ export function StoryEditor({
           aria-label="Story title"
           value={story.title}
           onChange={(e) => onChange({ title: e.target.value })}
-          className="mt-3 w-full rounded-md border border-transparent px-1 py-0.5 text-xl font-semibold tracking-tight hover:border-line focus:border-accent"
+          className="mt-3 w-full rounded-md border border-transparent px-1 py-0.5 text-lg font-semibold tracking-tight hover:border-line focus:border-accent sm:text-xl"
         />
       </header>
 
-      <div className="space-y-5 p-5">
+      <div className="space-y-5 p-4 sm:p-5">
         {story.quoteCheck.status === "not_found" && (
           <p className="rounded-md bg-discard-soft px-3 py-2 text-sm text-discard">
             The supporting quote does not appear in the transcript. Check the evidence before approving.
@@ -93,11 +96,11 @@ export function StoryEditor({
           </label>
           <label className="grid gap-1 text-sm">
             <span className="text-xs font-semibold uppercase tracking-wide text-muted">I want</span>
-            <textarea rows={2} value={story.iWant} onChange={(e) => onChange({ iWant: e.target.value })} className={field} />
+            <textarea rows={2} value={story.iWant} onChange={(e) => onChange({ iWant: e.target.value })} className={area} />
           </label>
           <label className="grid gap-1 text-sm">
             <span className="text-xs font-semibold uppercase tracking-wide text-muted">So that</span>
-            <textarea rows={2} value={story.soThat} onChange={(e) => onChange({ soThat: e.target.value })} className={field} />
+            <textarea rows={2} value={story.soThat} onChange={(e) => onChange({ soThat: e.target.value })} className={area} />
           </label>
         </div>
 
@@ -108,13 +111,13 @@ export function StoryEditor({
               <li key={i} className="rounded-lg border border-line p-3">
                 <div className="grid gap-2 text-sm">
                   {(["given", "when", "then"] as const).map((part) => (
-                    <label key={part} className="grid grid-cols-[52px_minmax(0,1fr)] items-start gap-2">
+                    <label key={part} className="grid grid-cols-[44px_minmax(0,1fr)] items-start gap-2 sm:grid-cols-[52px_minmax(0,1fr)]">
                       <span className="pt-2 text-xs font-semibold capitalize text-accent">{part}</span>
                       <textarea
                         rows={1}
                         value={ac[part]}
                         onChange={(e) => setCriterion(i, { [part]: e.target.value })}
-                        className={`${field} resize-y py-1.5`}
+                        className={`${area} resize-y py-1.5`}
                       />
                     </label>
                   ))}
@@ -171,22 +174,22 @@ export function StoryEditor({
               Reset to Claude’s draft
             </button>
           ) : (
-            <span>
+            <span className="hidden lg:inline">
               Shortcuts: <kbd className="font-mono">A</kbd> approve · <kbd className="font-mono">D</kbd> discard ·{" "}
               <kbd className="font-mono">J</kbd>/<kbd className="font-mono">K</kbd> next/previous
             </span>
           )}
         </div>
-        <div className="flex gap-2">
+        <div className="flex w-full gap-2 sm:w-auto">
           <button
             onClick={() => onDecision(story.status === "discarded" ? "pending" : "discarded")}
-            className="rounded-md border border-line px-4 py-2 text-sm font-medium hover:border-discard hover:text-discard"
+            className="flex-1 rounded-md border border-line px-4 py-2.5 text-sm font-medium hover:border-discard hover:text-discard sm:flex-none sm:py-2"
           >
             {story.status === "discarded" ? "Restore" : "Discard"}
           </button>
           <button
             onClick={() => onDecision(story.status === "approved" ? "pending" : "approved")}
-            className={`rounded-md px-4 py-2 text-sm font-medium text-white ${story.status === "approved" ? "bg-muted" : "bg-approve"}`}
+            className={`flex-1 rounded-md px-4 py-2.5 text-sm font-medium text-white sm:flex-none sm:py-2 ${story.status === "approved" ? "bg-muted" : "bg-approve"}`}
           >
             {story.status === "approved" ? "Undo approval" : edited ? "Approve with edits" : "Approve"}
           </button>

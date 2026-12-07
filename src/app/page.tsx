@@ -11,9 +11,9 @@ export default function Home() {
   );
 
   return (
-    <div className="mx-auto grid max-w-7xl gap-10 px-6 py-10 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="mx-auto grid max-w-7xl gap-10 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1fr)_340px]">
       <section>
-        <h1 className="text-3xl font-semibold tracking-tight">Turn a stakeholder meeting into backlog-ready stories.</h1>
+        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Turn a stakeholder meeting into backlog-ready stories.</h1>
         <p className="mt-3 max-w-2xl text-muted">
           Claude drafts requirements, user stories, open questions and contradictions from the transcript. You review
           every story before anything reaches Jira or Azure DevOps.

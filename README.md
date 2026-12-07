@@ -127,6 +127,7 @@ To refresh the demo data after you change the prompts, draft the three samples i
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Start the app on http://localhost:3000 |
+| `npm run dev:demo` | Start the app in demo mode (fictional meetings only, no Claude calls) |
 | `npm test` | Run the unit tests (parsing, quote checks, formatting, metrics) |
 | `npm run lint` | Lint |
 | `npm run build` | Production build |
