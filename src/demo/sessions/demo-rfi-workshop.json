@@ -1,0 +1,1782 @@
+{
+  "id": "demo-rfi-workshop",
+  "createdAt": "2026-12-07T01:51:49.819Z",
+  "updatedAt": "2026-12-07T01:57:49.629Z",
+  "isSample": true,
+  "transcript": {
+    "title": null,
+    "sourceName": "teams-rfi-submittals-workshop.vtt",
+    "format": "vtt",
+    "attendees": [
+      "Alex Moreno",
+      "Grace Liu",
+      "Ben Achterberg",
+      "Sofia Marquez"
+    ],
+    "segments": [
+      {
+        "id": "S001",
+        "speaker": "Alex Moreno",
+        "startSec": 3,
+        "text": "Thanks for joining. This is the second Waypoint workshop. Today is about RFIs and submittals during construction. I'd like to walk through how they flow today and where things break."
+      },
+      {
+        "id": "S002",
+        "speaker": "Grace Liu",
+        "startSec": 15,
+        "text": "Sure. From the QA side, the short version is that we miss response deadlines. Contractors send RFIs by email, they land in whatever inbox, and we log them in a shared spreadsheet when someone remembers."
+      },
+      {
+        "id": "S003",
+        "speaker": "Ben Achterberg",
+        "startSec": 32,
+        "text": "And the contract usually gives us seven or ten calendar days to respond. If we're late, the contractor can claim a delay. We've had two delay claims this year that started with a late RFI."
+      },
+      {
+        "id": "S004",
+        "speaker": "Alex Moreno",
+        "startSec": 45,
+        "text": "What information do you capture for each RFI today?"
+      },
+      {
+        "id": "S005",
+        "speaker": "Sofia Marquez",
+        "startSec": 52,
+        "text": "Number, project, the question, who asked, date received, date due, who's assigned, and the response. Plus attachments, usually marked-up drawings or photos. The numbering is per project, RFI 001, 002 and so on, and it has to match what the contractor uses."
+      },
+      {
+        "id": "S006",
+        "speaker": "Alex Moreno",
+        "startSec": 73,
+        "text": "And what would help most with the deadlines?"
+      },
+      {
+        "id": "S007",
+        "speaker": "Ben Achterberg",
+        "startSec": 81,
+        "text": "A log where every RFI has an owner and a due date, and a reminder two days before it's due. And if it goes overdue, the PM should get notified too, not just the engineer."
+      },
+      {
+        "id": "S008",
+        "speaker": "Grace Liu",
+        "startSec": 99,
+        "text": "I'd add one thing. Before a response goes back to the contractor, a second engineer should check it. Today that check happens maybe half the time."
+      },
+      {
+        "id": "S009",
+        "speaker": "Ben Achterberg",
+        "startSec": 111,
+        "text": "For RFIs that's a bit heavy, honestly. Most of them are simple clarifications. A required second check on every single one will slow us down, and we're already late."
+      },
+      {
+        "id": "S010",
+        "speaker": "Grace Liu",
+        "startSec": 126,
+        "text": "Then at least for anything that changes the design. If the answer changes a drawing or a spec, it needs a second set of eyes. That's not optional."
+      },
+      {
+        "id": "S011",
+        "speaker": "Alex Moreno",
+        "startSec": 137,
+        "text": "Okay, so the review rule might depend on whether the response changes the design. I'll capture that. Let's move to submittals."
+      },
+      {
+        "id": "S012",
+        "speaker": "Sofia Marquez",
+        "startSec": 145,
+        "text": "Submittals are shop drawings, product data, samples. The contractor sends a package, we log it, route it to the right reviewer, and return it with a stamp. The stamps are Approved, Approved as Noted, Revise and Resubmit, and Rejected. If it's Revise and Resubmit, the next version keeps the same number with a revision letter."
+      },
+      {
+        "id": "S013",
+        "speaker": "Ben Achterberg",
+        "startSec": 171,
+        "text": "The big pain is files. Shop drawing packages can be huge. I had a steel package last month that was a 180 megabyte PDF. Email bounces it, so they send a download link that expires."
+      },
+      {
+        "id": "S014",
+        "speaker": "Alex Moreno",
+        "startSec": 186,
+        "text": "So Waypoint would need to store files that size?"
+      },
+      {
+        "id": "S015",
+        "speaker": "Sofia Marquez",
+        "startSec": 193,
+        "text": "Yes, I'd say up to 200 megabytes per file to be safe. And we need to keep every version, not just the latest."
+      },
+      {
+        "id": "S016",
+        "speaker": "Grace Liu",
+        "startSec": 204,
+        "text": "Which brings me to retention and audit. Every status change on an RFI or submittal needs to be logged, who did what and when, and it can't be edited. If there's a claim, our lawyers ask for the full history. Company policy is to keep project records for seven years after project closeout."
+      },
+      {
+        "id": "S017",
+        "speaker": "Sofia Marquez",
+        "startSec": 227,
+        "text": "For most projects, yes. But our state DOT contracts require ten years. So if we set seven across the board we'd be out of compliance on the DOT work."
+      },
+      {
+        "id": "S018",
+        "speaker": "Grace Liu",
+        "startSec": 245,
+        "text": "Hm. I didn't know that. Then I'd rather keep everything for ten, but I'd need to check with legal about storage cost."
+      },
+      {
+        "id": "S019",
+        "speaker": "Alex Moreno",
+        "startSec": 254,
+        "text": "I'll log that as something to confirm with legal. Ben, how do you work on site?"
+      },
+      {
+        "id": "S020",
+        "speaker": "Ben Achterberg",
+        "startSec": 262,
+        "text": "I'm on site two or three days a week during construction. I'd love to look up an RFI or a submittal status on my tablet while I'm walking the site with the contractor. Connectivity on some of our sites is terrible though, so it'd need to work offline, at least for viewing."
+      },
+      {
+        "id": "S021",
+        "speaker": "Alex Moreno",
+        "startSec": 285,
+        "text": "Noted. In the first session IT said phase one is desktop web only, so I'll flag the tablet and offline need against that."
+      },
+      {
+        "id": "S022",
+        "speaker": "Sofia Marquez",
+        "startSec": 296,
+        "text": "One more thing. Contractors keep asking for a portal so they can submit RFIs and submittals directly and see status. That would save my team a lot of data entry."
+      },
+      {
+        "id": "S023",
+        "speaker": "Grace Liu",
+        "startSec": 310,
+        "text": "That's a big decision though. External users means security review, contracts, support. I wouldn't promise that to anyone yet."
+      },
+      {
+        "id": "S024",
+        "speaker": "Alex Moreno",
+        "startSec": 322,
+        "text": "Agreed, I'll capture it as an open question for leadership, not a commitment. Anything about reporting?"
+      },
+      {
+        "id": "S025",
+        "speaker": "Ben Achterberg",
+        "startSec": 331,
+        "text": "A weekly list per project: open RFIs, overdue RFIs, submittals in review and how many days they've been sitting. I'd send that to the contractor before our weekly construction meeting."
+      },
+      {
+        "id": "S026",
+        "speaker": "Sofia Marquez",
+        "startSec": 346,
+        "text": "And export to PDF, because the contractor won't log in to anything."
+      },
+      {
+        "id": "S027",
+        "speaker": "Alex Moreno",
+        "startSec": 357,
+        "text": "Perfect. I'll send draft stories and open questions by Friday. Thank you all."
+      }
+    ],
+    "durationSec": 357,
+    "wordCount": 735
+  },
+  "run": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "startedAt": "2026-12-07T01:55:35.074Z",
+    "completedAt": "2026-12-07T01:57:49.617Z",
+    "durationMs": 134543,
+    "inputTokens": 13391,
+    "outputTokens": 16806,
+    "estimatedCostUsd": 0.38968400000000003,
+    "servedByFallback": false
+  },
+  "extraction": {
+    "meetingTitle": "RFI and submittal workflow workshop",
+    "meetingSummary": "The second Waypoint workshop reviewed how RFIs and submittals flow during construction and where the process breaks, mainly missed RFI deadlines that lead to delay claims. Stakeholders asked for an RFI log with owners, due dates, reminders and overdue alerts, a submittal log with stamps and revisions, large file storage with versions, an immutable audit trail, and weekly PDF reports. Still open: the scope of second-engineer review, the record retention period (7 vs 10 years, pending legal), tablet and offline access against IT's desktop-only phase one, and a contractor portal, which goes to leadership.",
+    "requirements": [
+      {
+        "id": "FR-01",
+        "type": "functional",
+        "area": "RFI log",
+        "statement": "The system shall record for each RFI its number, project, question, requester, date received, date due, assignee, response and attachments such as marked-up drawings or photos.",
+        "source": {
+          "segmentIds": [
+            "S005"
+          ],
+          "quote": "Number, project, the question, who asked, date received, date due, who's assigned, and the response. Plus attachments, usually marked-up drawings or photos."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S005"
+          ]
+        }
+      },
+      {
+        "id": "FR-02",
+        "type": "functional",
+        "area": "RFI log",
+        "statement": "The system shall number RFIs per project (e.g., RFI 001, 002) in a way that can match the contractor's numbering.",
+        "source": {
+          "segmentIds": [
+            "S005"
+          ],
+          "quote": "The numbering is per project, RFI 001, 002 and so on, and it has to match what the contractor uses."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S005"
+          ]
+        }
+      },
+      {
+        "id": "FR-03",
+        "type": "functional",
+        "area": "RFI deadlines",
+        "statement": "The system shall require every RFI to have an assigned owner and a due date.",
+        "source": {
+          "segmentIds": [
+            "S007"
+          ],
+          "quote": "A log where every RFI has an owner and a due date"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007"
+          ]
+        }
+      },
+      {
+        "id": "FR-04",
+        "type": "functional",
+        "area": "RFI deadlines",
+        "statement": "The system shall send the RFI owner a reminder two days before the RFI's due date.",
+        "source": {
+          "segmentIds": [
+            "S007"
+          ],
+          "quote": "and a reminder two days before it's due."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007"
+          ]
+        }
+      },
+      {
+        "id": "FR-05",
+        "type": "functional",
+        "area": "RFI deadlines",
+        "statement": "The system shall notify both the assigned engineer and the project manager when an RFI becomes overdue.",
+        "source": {
+          "segmentIds": [
+            "S007"
+          ],
+          "quote": "if it goes overdue, the PM should get notified too, not just the engineer."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007"
+          ]
+        }
+      },
+      {
+        "id": "FR-06",
+        "type": "functional",
+        "area": "RFI review",
+        "statement": "The system shall require a second engineer to check an RFI response before it is sent to the contractor when the response changes a drawing or specification; whether this check applies to other RFI responses is TBD because stakeholders disagree.",
+        "source": {
+          "segmentIds": [
+            "S008",
+            "S009",
+            "S010"
+          ],
+          "quote": "a second engineer should check it … A required second check on every single one will slow us down … If the answer changes a drawing or a spec, it needs a second set of eyes."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S008",
+            "S009",
+            "S010"
+          ]
+        }
+      },
+      {
+        "id": "FR-07",
+        "type": "functional",
+        "area": "Submittal log",
+        "statement": "The system shall let staff log incoming submittal packages (shop drawings, product data, samples) and route each to a reviewer.",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "Submittals are shop drawings, product data, samples. The contractor sends a package, we log it, route it to the right reviewer"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "FR-08",
+        "type": "functional",
+        "area": "Submittal review",
+        "statement": "The system shall let the reviewer return a submittal with one of the stamps Approved, Approved as Noted, Revise and Resubmit, or Rejected.",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "The stamps are Approved, Approved as Noted, Revise and Resubmit, and Rejected."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "FR-09",
+        "type": "functional",
+        "area": "Submittal review",
+        "statement": "The system shall log the next version of a Revise and Resubmit submittal under the same submittal number with a revision letter.",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "If it's Revise and Resubmit, the next version keeps the same number with a revision letter."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "FR-10",
+        "type": "functional",
+        "area": "Document management",
+        "statement": "The system shall keep every version of an uploaded file, not only the latest.",
+        "source": {
+          "segmentIds": [
+            "S015"
+          ],
+          "quote": "we need to keep every version, not just the latest."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S015"
+          ]
+        }
+      },
+      {
+        "id": "FR-11",
+        "type": "functional",
+        "area": "Reporting",
+        "statement": "The system shall produce a weekly per-project report listing open RFIs, overdue RFIs and submittals in review with the number of days each has been in review.",
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "A weekly list per project: open RFIs, overdue RFIs, submittals in review and how many days they've been sitting."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        }
+      },
+      {
+        "id": "FR-12",
+        "type": "functional",
+        "area": "Reporting",
+        "statement": "The system shall export the weekly project report to PDF.",
+        "source": {
+          "segmentIds": [
+            "S026"
+          ],
+          "quote": "And export to PDF, because the contractor won't log in to anything."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S026"
+          ]
+        }
+      },
+      {
+        "id": "NFR-01",
+        "type": "non_functional",
+        "area": "Performance",
+        "statement": "The system shall accept and store files of up to 200 megabytes each.",
+        "source": {
+          "segmentIds": [
+            "S013",
+            "S015"
+          ],
+          "quote": "a 180 megabyte PDF … up to 200 megabytes per file to be safe."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S013",
+            "S015"
+          ]
+        }
+      },
+      {
+        "id": "NFR-02",
+        "type": "non_functional",
+        "area": "Audit",
+        "statement": "The system shall log every status change on an RFI or submittal with the user, action and timestamp, and shall prevent anyone from editing these log entries.",
+        "source": {
+          "segmentIds": [
+            "S016"
+          ],
+          "quote": "Every status change on an RFI or submittal needs to be logged, who did what and when, and it can't be edited."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S016"
+          ]
+        }
+      },
+      {
+        "id": "NFR-03",
+        "type": "non_functional",
+        "area": "Compliance",
+        "statement": "The system shall retain project records for [retention period TBD: seven years under company policy vs ten years required by state DOT contracts; pending legal confirmation] after project closeout.",
+        "source": {
+          "segmentIds": [
+            "S016",
+            "S017",
+            "S018"
+          ],
+          "quote": "Company policy is to keep project records for seven years after project closeout. … But our state DOT contracts require ten years. … I'd need to check with legal about storage cost."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S016",
+            "S017",
+            "S018"
+          ]
+        }
+      },
+      {
+        "id": "NFR-04",
+        "type": "non_functional",
+        "area": "Platform",
+        "statement": "The system shall be delivered as a desktop web application in phase one.",
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "IT said phase one is desktop web only"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "NFR-05",
+        "type": "non_functional",
+        "area": "Availability",
+        "statement": "The system shall let users view RFI and submittal status on a tablet without network connectivity.",
+        "source": {
+          "segmentIds": [
+            "S020"
+          ],
+          "quote": "I'd love to look up an RFI or a submittal status on my tablet … it'd need to work offline, at least for viewing."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S020"
+          ]
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "US-01",
+        "title": "Log incoming RFIs with full details",
+        "asA": "coordinator who logs incoming contractor RFIs",
+        "iWant": "to record each RFI with its number, project, question, requester, dates, assignee, response and attachments, numbered per project to match the contractor",
+        "soThat": "RFIs no longer depend on someone remembering to add them to a shared spreadsheet",
+        "acceptanceCriteria": [
+          {
+            "given": "a new RFI received from a contractor",
+            "when": "the coordinator logs it",
+            "then": "the system stores the project, question, requester, date received, date due, assignee and attachments"
+          },
+          {
+            "given": "a project whose last RFI is RFI 002",
+            "when": "a new RFI is logged for that project",
+            "then": "the RFI can be numbered RFI 003 in that project's own sequence"
+          },
+          {
+            "given": "the contractor uses a specific RFI number",
+            "when": "the coordinator logs the RFI",
+            "then": "the RFI number in the system matches the contractor's number"
+          },
+          {
+            "given": "a logged RFI",
+            "when": "the coordinator attaches a marked-up drawing or photo",
+            "then": "the attachment is saved with the RFI and can be opened from it"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "A reliable log replaces the spreadsheet process that stakeholders named as the root of missed deadlines.",
+        "requirementIds": [
+          "FR-01",
+          "FR-02"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S002",
+            "S005"
+          ],
+          "quote": "we log them in a shared spreadsheet when someone remembers. … The numbering is per project, RFI 001, 002 and so on, and it has to match what the contractor uses."
+        },
+        "blockedByQuestionIds": [
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S002",
+            "S005"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Log incoming RFIs with full details",
+          "asA": "coordinator who logs incoming contractor RFIs",
+          "iWant": "to record each RFI with its number, project, question, requester, dates, assignee, response and attachments, numbered per project to match the contractor",
+          "soThat": "RFIs no longer depend on someone remembering to add them to a shared spreadsheet",
+          "acceptanceCriteria": [
+            {
+              "given": "a new RFI received from a contractor",
+              "when": "the coordinator logs it",
+              "then": "the system stores the project, question, requester, date received, date due, assignee and attachments"
+            },
+            {
+              "given": "a project whose last RFI is RFI 002",
+              "when": "a new RFI is logged for that project",
+              "then": "the RFI can be numbered RFI 003 in that project's own sequence"
+            },
+            {
+              "given": "the contractor uses a specific RFI number",
+              "when": "the coordinator logs the RFI",
+              "then": "the RFI number in the system matches the contractor's number"
+            },
+            {
+              "given": "a logged RFI",
+              "when": "the coordinator attaches a marked-up drawing or photo",
+              "then": "the attachment is saved with the RFI and can be opened from it"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-02",
+        "title": "Owner, due date and reminder per RFI",
+        "asA": "engineer assigned to answer an RFI",
+        "iWant": "every RFI to have an owner and a due date, and to get a reminder two days before it is due",
+        "soThat": "we respond within the contractual period and avoid delay claims",
+        "acceptanceCriteria": [
+          {
+            "given": "an RFI being logged",
+            "when": "no owner or due date is entered",
+            "then": "the system does not save the RFI and asks for the missing owner or due date"
+          },
+          {
+            "given": "an open RFI due on a given date",
+            "when": "the date is two days away",
+            "then": "the assigned engineer receives a reminder"
+          },
+          {
+            "given": "an RFI that has already been answered",
+            "when": "the date is two days before it was due",
+            "then": "no reminder is sent"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Missed response deadlines are the core pain and have already caused two delay claims this year.",
+        "requirementIds": [
+          "FR-03",
+          "FR-04"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S003",
+            "S007"
+          ],
+          "quote": "If we're late, the contractor can claim a delay. … A log where every RFI has an owner and a due date, and a reminder two days before it's due."
+        },
+        "blockedByQuestionIds": [
+          "Q-03"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S003",
+            "S007"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Owner, due date and reminder per RFI",
+          "asA": "engineer assigned to answer an RFI",
+          "iWant": "every RFI to have an owner and a due date, and to get a reminder two days before it is due",
+          "soThat": "we respond within the contractual period and avoid delay claims",
+          "acceptanceCriteria": [
+            {
+              "given": "an RFI being logged",
+              "when": "no owner or due date is entered",
+              "then": "the system does not save the RFI and asks for the missing owner or due date"
+            },
+            {
+              "given": "an open RFI due on a given date",
+              "when": "the date is two days away",
+              "then": "the assigned engineer receives a reminder"
+            },
+            {
+              "given": "an RFI that has already been answered",
+              "when": "the date is two days before it was due",
+              "then": "no reminder is sent"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-03",
+        "title": "Overdue RFI alert to PM",
+        "asA": "project manager",
+        "iWant": "to be notified when an RFI on my project goes overdue, along with the assigned engineer",
+        "soThat": "I can step in before a late response turns into a delay claim",
+        "acceptanceCriteria": [
+          {
+            "given": "an open RFI",
+            "when": "its due date passes without a response being sent",
+            "then": "the system notifies both the assigned engineer and the project manager"
+          },
+          {
+            "given": "an RFI answered on or before its due date",
+            "when": "the due date passes",
+            "then": "no overdue notification is sent"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Overdue escalation directly targets the missed-deadline problem behind the delay claims.",
+        "requirementIds": [
+          "FR-05"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S007"
+          ],
+          "quote": "if it goes overdue, the PM should get notified too, not just the engineer."
+        },
+        "blockedByQuestionIds": [
+          "Q-03",
+          "Q-06"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Overdue RFI alert to PM",
+          "asA": "project manager",
+          "iWant": "to be notified when an RFI on my project goes overdue, along with the assigned engineer",
+          "soThat": "I can step in before a late response turns into a delay claim",
+          "acceptanceCriteria": [
+            {
+              "given": "an open RFI",
+              "when": "its due date passes without a response being sent",
+              "then": "the system notifies both the assigned engineer and the project manager"
+            },
+            {
+              "given": "an RFI answered on or before its due date",
+              "when": "the due date passes",
+              "then": "no overdue notification is sent"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-04",
+        "title": "Second-engineer check on RFI responses",
+        "asA": "QA representative",
+        "iWant": "a second engineer to check RFI responses that change a drawing or specification before they go back to the contractor",
+        "soThat": "design changes always get a second set of eyes instead of the check happening about half the time",
+        "acceptanceCriteria": [
+          {
+            "given": "an RFI response flagged as changing a drawing or specification",
+            "when": "the engineer tries to send it to the contractor",
+            "then": "the system blocks sending until a second engineer has recorded a check"
+          },
+          {
+            "given": "an RFI response that does not change the design",
+            "when": "the engineer sends it",
+            "then": "a second check is [required/optional TBD: stakeholders disagree]"
+          },
+          {
+            "given": "a design-changing response that has been checked",
+            "when": "the response is viewed",
+            "then": "the system shows which second engineer checked it and when"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "QA called the second check on design-changing responses non-optional; the scope for simple clarifications is still disputed.",
+        "requirementIds": [
+          "FR-06"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S008",
+            "S009",
+            "S010"
+          ],
+          "quote": "Today that check happens maybe half the time. … A required second check on every single one will slow us down … That's not optional."
+        },
+        "blockedByQuestionIds": [
+          "Q-02",
+          "C-01"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S008",
+            "S009",
+            "S010"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Second-engineer check on RFI responses",
+          "asA": "QA representative",
+          "iWant": "a second engineer to check RFI responses that change a drawing or specification before they go back to the contractor",
+          "soThat": "design changes always get a second set of eyes instead of the check happening about half the time",
+          "acceptanceCriteria": [
+            {
+              "given": "an RFI response flagged as changing a drawing or specification",
+              "when": "the engineer tries to send it to the contractor",
+              "then": "the system blocks sending until a second engineer has recorded a check"
+            },
+            {
+              "given": "an RFI response that does not change the design",
+              "when": "the engineer sends it",
+              "then": "a second check is [required/optional TBD: stakeholders disagree]"
+            },
+            {
+              "given": "a design-changing response that has been checked",
+              "when": "the response is viewed",
+              "then": "the system shows which second engineer checked it and when"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-05",
+        "title": "Log and route submittal packages",
+        "asA": "coordinator who logs incoming submittals",
+        "iWant": "to log a contractor's submittal package and route it to the right reviewer",
+        "soThat": "each package reaches a responsible reviewer and can be tracked",
+        "acceptanceCriteria": [
+          {
+            "given": "a submittal package of shop drawings, product data or samples",
+            "when": "the coordinator logs it",
+            "then": "the system creates a submittal record with a number and the package type"
+          },
+          {
+            "given": "a logged submittal",
+            "when": "the coordinator routes it to a reviewer",
+            "then": "the submittal shows that reviewer as assigned and its status as in review"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Logging and routing is the basic submittal workflow this workshop set out to support.",
+        "requirementIds": [
+          "FR-07"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "The contractor sends a package, we log it, route it to the right reviewer, and return it with a stamp."
+        },
+        "blockedByQuestionIds": [
+          "Q-04",
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Log and route submittal packages",
+          "asA": "coordinator who logs incoming submittals",
+          "iWant": "to log a contractor's submittal package and route it to the right reviewer",
+          "soThat": "each package reaches a responsible reviewer and can be tracked",
+          "acceptanceCriteria": [
+            {
+              "given": "a submittal package of shop drawings, product data or samples",
+              "when": "the coordinator logs it",
+              "then": "the system creates a submittal record with a number and the package type"
+            },
+            {
+              "given": "a logged submittal",
+              "when": "the coordinator routes it to a reviewer",
+              "then": "the submittal shows that reviewer as assigned and its status as in review"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-06",
+        "title": "Stamp and return submittals",
+        "asA": "submittal reviewer",
+        "iWant": "to return a submittal with an Approved, Approved as Noted, Revise and Resubmit, or Rejected stamp",
+        "soThat": "the contractor gets a clear, recorded review outcome",
+        "acceptanceCriteria": [
+          {
+            "given": "a submittal in review",
+            "when": "the reviewer completes the review",
+            "then": "the reviewer must choose one of Approved, Approved as Noted, Revise and Resubmit, or Rejected"
+          },
+          {
+            "given": "a stamped submittal",
+            "when": "anyone views it",
+            "then": "the stamp, reviewer and date are shown"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "The four stamps are the defined outcome of every submittal review.",
+        "requirementIds": [
+          "FR-08"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "The stamps are Approved, Approved as Noted, Revise and Resubmit, and Rejected."
+        },
+        "blockedByQuestionIds": [],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Stamp and return submittals",
+          "asA": "submittal reviewer",
+          "iWant": "to return a submittal with an Approved, Approved as Noted, Revise and Resubmit, or Rejected stamp",
+          "soThat": "the contractor gets a clear, recorded review outcome",
+          "acceptanceCriteria": [
+            {
+              "given": "a submittal in review",
+              "when": "the reviewer completes the review",
+              "then": "the reviewer must choose one of Approved, Approved as Noted, Revise and Resubmit, or Rejected"
+            },
+            {
+              "given": "a stamped submittal",
+              "when": "anyone views it",
+              "then": "the stamp, reviewer and date are shown"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-07",
+        "title": "Track resubmittals with revision letters",
+        "asA": "coordinator who logs incoming submittals",
+        "iWant": "a resubmitted package to keep the same submittal number with a revision letter",
+        "soThat": "all versions of a submittal can be traced as one item",
+        "acceptanceCriteria": [
+          {
+            "given": "a submittal stamped Revise and Resubmit",
+            "when": "the contractor's next version is logged",
+            "then": "it keeps the same submittal number with the next revision letter"
+          },
+          {
+            "given": "a submittal with several revisions",
+            "when": "a user opens it",
+            "then": "every revision and its stamp are listed"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "It is the stated numbering rule for resubmittals but supports, rather than forms, the core deadline problem.",
+        "requirementIds": [
+          "FR-09"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "If it's Revise and Resubmit, the next version keeps the same number with a revision letter."
+        },
+        "blockedByQuestionIds": [
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Track resubmittals with revision letters",
+          "asA": "coordinator who logs incoming submittals",
+          "iWant": "a resubmitted package to keep the same submittal number with a revision letter",
+          "soThat": "all versions of a submittal can be traced as one item",
+          "acceptanceCriteria": [
+            {
+              "given": "a submittal stamped Revise and Resubmit",
+              "when": "the contractor's next version is logged",
+              "then": "it keeps the same submittal number with the next revision letter"
+            },
+            {
+              "given": "a submittal with several revisions",
+              "when": "a user opens it",
+              "then": "every revision and its stamp are listed"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-08",
+        "title": "Upload large files and keep versions",
+        "asA": "coordinator who logs incoming submittals",
+        "iWant": "to upload files of up to 200 megabytes and keep every version",
+        "soThat": "large shop drawing packages no longer arrive by bouncing emails or download links that expire",
+        "acceptanceCriteria": [
+          {
+            "given": "a 180 megabyte PDF shop drawing package",
+            "when": "the coordinator uploads it to a submittal",
+            "then": "the upload succeeds and the file can be downloaded intact"
+          },
+          {
+            "given": "a file larger than 200 megabytes",
+            "when": "the coordinator tries to upload it",
+            "then": "the system rejects it with a clear message about the size limit"
+          },
+          {
+            "given": "a file that already has an earlier version",
+            "when": "a new version is uploaded",
+            "then": "both versions are kept and can each be opened"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Stakeholders called file handling the big pain for submittals.",
+        "requirementIds": [
+          "NFR-01",
+          "FR-10"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S013",
+            "S015"
+          ],
+          "quote": "The big pain is files. … Email bounces it, so they send a download link that expires. … up to 200 megabytes per file to be safe."
+        },
+        "blockedByQuestionIds": [
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S013",
+            "S015"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Upload large files and keep versions",
+          "asA": "coordinator who logs incoming submittals",
+          "iWant": "to upload files of up to 200 megabytes and keep every version",
+          "soThat": "large shop drawing packages no longer arrive by bouncing emails or download links that expire",
+          "acceptanceCriteria": [
+            {
+              "given": "a 180 megabyte PDF shop drawing package",
+              "when": "the coordinator uploads it to a submittal",
+              "then": "the upload succeeds and the file can be downloaded intact"
+            },
+            {
+              "given": "a file larger than 200 megabytes",
+              "when": "the coordinator tries to upload it",
+              "then": "the system rejects it with a clear message about the size limit"
+            },
+            {
+              "given": "a file that already has an earlier version",
+              "when": "a new version is uploaded",
+              "then": "both versions are kept and can each be opened"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-09",
+        "title": "Uneditable audit history",
+        "asA": "QA representative",
+        "iWant": "every status change on an RFI or submittal logged with who did what and when, with no ability to edit it",
+        "soThat": "we can give our lawyers the full history when there is a claim",
+        "acceptanceCriteria": [
+          {
+            "given": "an RFI or submittal",
+            "when": "its status changes",
+            "then": "the system records the user, the change and the timestamp"
+          },
+          {
+            "given": "an existing audit entry",
+            "when": "any user, including an administrator, tries to edit or delete it",
+            "then": "the system prevents the change"
+          },
+          {
+            "given": "an RFI or submittal involved in a claim",
+            "when": "QA requests its history",
+            "then": "the system shows all status changes in time order"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "A complete, uneditable history is needed to defend delay claims.",
+        "requirementIds": [
+          "NFR-02"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S016"
+          ],
+          "quote": "Every status change on an RFI or submittal needs to be logged, who did what and when, and it can't be edited. If there's a claim, our lawyers ask for the full history."
+        },
+        "blockedByQuestionIds": [],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S016"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Uneditable audit history",
+          "asA": "QA representative",
+          "iWant": "every status change on an RFI or submittal logged with who did what and when, with no ability to edit it",
+          "soThat": "we can give our lawyers the full history when there is a claim",
+          "acceptanceCriteria": [
+            {
+              "given": "an RFI or submittal",
+              "when": "its status changes",
+              "then": "the system records the user, the change and the timestamp"
+            },
+            {
+              "given": "an existing audit entry",
+              "when": "any user, including an administrator, tries to edit or delete it",
+              "then": "the system prevents the change"
+            },
+            {
+              "given": "an RFI or submittal involved in a claim",
+              "when": "QA requests its history",
+              "then": "the system shows all status changes in time order"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-10",
+        "title": "Retain records per compliance period",
+        "asA": "QA representative",
+        "iWant": "project records kept for the required retention period after project closeout",
+        "soThat": "we comply with company policy and state DOT contract requirements",
+        "acceptanceCriteria": [
+          {
+            "given": "a project closed out",
+            "when": "less than [retention period TBD: 7 vs 10 years, pending legal] has passed",
+            "then": "all of its RFIs, submittals, files and audit history remain available"
+          },
+          {
+            "given": "a state DOT project",
+            "when": "retention is applied",
+            "then": "records are kept for at least ten years after closeout"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Retention is a compliance need, and seven years would put DOT work out of compliance.",
+        "requirementIds": [
+          "NFR-03"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S016",
+            "S017",
+            "S018"
+          ],
+          "quote": "Company policy is to keep project records for seven years after project closeout. … So if we set seven across the board we'd be out of compliance on the DOT work."
+        },
+        "blockedByQuestionIds": [
+          "C-02"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S016",
+            "S017"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Retain records per compliance period",
+          "asA": "QA representative",
+          "iWant": "project records kept for the required retention period after project closeout",
+          "soThat": "we comply with company policy and state DOT contract requirements",
+          "acceptanceCriteria": [
+            {
+              "given": "a project closed out",
+              "when": "less than [retention period TBD: 7 vs 10 years, pending legal] has passed",
+              "then": "all of its RFIs, submittals, files and audit history remain available"
+            },
+            {
+              "given": "a state DOT project",
+              "when": "retention is applied",
+              "then": "records are kept for at least ten years after closeout"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-11",
+        "title": "Weekly project status report as PDF",
+        "asA": "engineer who runs the weekly construction meeting with the contractor",
+        "iWant": "a weekly per-project list of open and overdue RFIs and submittals in review with days in review, exported to PDF",
+        "soThat": "I can send it to the contractor before our weekly construction meeting without them logging in",
+        "acceptanceCriteria": [
+          {
+            "given": "a project with open RFIs, overdue RFIs and submittals in review",
+            "when": "the weekly report is generated",
+            "then": "it lists each group separately and shows how many days each submittal has been in review"
+          },
+          {
+            "given": "a generated weekly report",
+            "when": "the engineer exports it",
+            "then": "a PDF is produced with the same content"
+          },
+          {
+            "given": "a project with no overdue RFIs",
+            "when": "the report is generated",
+            "then": "the overdue section shows that there are none"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "It is a clear request for meeting preparation but was not named as part of the core deadline pain.",
+        "requirementIds": [
+          "FR-11",
+          "FR-12"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S025",
+            "S026"
+          ],
+          "quote": "I'd send that to the contractor before our weekly construction meeting. … And export to PDF, because the contractor won't log in to anything."
+        },
+        "blockedByQuestionIds": [
+          "Q-08"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025",
+            "S026"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Weekly project status report as PDF",
+          "asA": "engineer who runs the weekly construction meeting with the contractor",
+          "iWant": "a weekly per-project list of open and overdue RFIs and submittals in review with days in review, exported to PDF",
+          "soThat": "I can send it to the contractor before our weekly construction meeting without them logging in",
+          "acceptanceCriteria": [
+            {
+              "given": "a project with open RFIs, overdue RFIs and submittals in review",
+              "when": "the weekly report is generated",
+              "then": "it lists each group separately and shows how many days each submittal has been in review"
+            },
+            {
+              "given": "a generated weekly report",
+              "when": "the engineer exports it",
+              "then": "a PDF is produced with the same content"
+            },
+            {
+              "given": "a project with no overdue RFIs",
+              "when": "the report is generated",
+              "then": "the overdue section shows that there are none"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-12",
+        "title": "Offline tablet status lookup on site",
+        "asA": "engineer who walks construction sites with the contractor",
+        "iWant": "to look up an RFI or submittal status on my tablet even without connectivity",
+        "soThat": "I can answer status questions while walking the site",
+        "acceptanceCriteria": [
+          {
+            "given": "a tablet with no network connection",
+            "when": "the engineer opens an RFI or submittal previously synced",
+            "then": "its status is displayed"
+          },
+          {
+            "given": "the tablet regains connectivity",
+            "when": "the engineer opens the app",
+            "then": "the displayed statuses are refreshed"
+          }
+        ],
+        "priority": "wont",
+        "priorityRationale": "IT stated phase one is desktop web only, so tablet and offline use fall outside the current phase.",
+        "requirementIds": [
+          "NFR-05",
+          "NFR-04"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S020",
+            "S021"
+          ],
+          "quote": "it'd need to work offline, at least for viewing. … IT said phase one is desktop web only"
+        },
+        "blockedByQuestionIds": [
+          "Q-07",
+          "C-03"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S020",
+            "S021"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Offline tablet status lookup on site",
+          "asA": "engineer who walks construction sites with the contractor",
+          "iWant": "to look up an RFI or submittal status on my tablet even without connectivity",
+          "soThat": "I can answer status questions while walking the site",
+          "acceptanceCriteria": [
+            {
+              "given": "a tablet with no network connection",
+              "when": "the engineer opens an RFI or submittal previously synced",
+              "then": "its status is displayed"
+            },
+            {
+              "given": "the tablet regains connectivity",
+              "when": "the engineer opens the app",
+              "then": "the displayed statuses are refreshed"
+            }
+          ],
+          "priority": "wont"
+        }
+      },
+      {
+        "id": "US-13",
+        "title": "Contractor portal for submissions",
+        "asA": "coordinator who logs incoming RFIs and submittals",
+        "iWant": "contractors to submit RFIs and submittals directly and see their status through a portal",
+        "soThat": "my team saves a lot of data entry",
+        "acceptanceCriteria": [
+          {
+            "given": "a contractor user on the portal",
+            "when": "they submit an RFI",
+            "then": "it appears in the project's RFI log without manual entry"
+          },
+          {
+            "given": "a contractor user on the portal",
+            "when": "they open a submitted item",
+            "then": "they see its current status"
+          }
+        ],
+        "priority": "wont",
+        "priorityRationale": "Stakeholders explicitly made the portal an open question for leadership, not a commitment.",
+        "requirementIds": [],
+        "investConcerns": [
+          "too_large",
+          "unclear_value"
+        ],
+        "splitSuggestion": "After a leadership decision, split into contractor RFI submission, contractor submittal submission, contractor status view, and external user security and access.",
+        "source": {
+          "segmentIds": [
+            "S022",
+            "S023",
+            "S024"
+          ],
+          "quote": "That would save my team a lot of data entry. … I wouldn't promise that to anyone yet. … I'll capture it as an open question for leadership, not a commitment."
+        },
+        "blockedByQuestionIds": [
+          "Q-01"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S022",
+            "S023",
+            "S024"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Contractor portal for submissions",
+          "asA": "coordinator who logs incoming RFIs and submittals",
+          "iWant": "contractors to submit RFIs and submittals directly and see their status through a portal",
+          "soThat": "my team saves a lot of data entry",
+          "acceptanceCriteria": [
+            {
+              "given": "a contractor user on the portal",
+              "when": "they submit an RFI",
+              "then": "it appears in the project's RFI log without manual entry"
+            },
+            {
+              "given": "a contractor user on the portal",
+              "when": "they open a submitted item",
+              "then": "they see its current status"
+            }
+          ],
+          "priority": "wont"
+        }
+      }
+    ],
+    "openQuestions": [
+      {
+        "id": "Q-01",
+        "question": "Will Waypoint offer a contractor portal where contractors submit RFIs and submittals and see their status, and if so, in which phase?",
+        "askWho": "Leadership, with security, contracts and support input",
+        "whyItMatters": "External users require a security review, contract changes and support. US-13 cannot be committed or sized until leadership decides.",
+        "relatedStoryIds": [
+          "US-13"
+        ],
+        "source": {
+          "segmentIds": [
+            "S022",
+            "S023",
+            "S024"
+          ],
+          "quote": "Contractors keep asking for a portal so they can submit RFIs and submittals directly and see status. … I wouldn't promise that to anyone yet. … I'll capture it as an open question for leadership, not a commitment."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S022",
+            "S023",
+            "S024"
+          ]
+        }
+      },
+      {
+        "id": "Q-02",
+        "question": "Who decides that an RFI response changes a drawing or specification, and how is that recorded so the second-engineer check is triggered?",
+        "askWho": "Grace Liu (QA) and Ben Achterberg",
+        "whyItMatters": "US-04 blocks sending only for responses flagged as design-changing. Nobody said who sets this flag or when, so the blocking rule cannot be specified.",
+        "relatedStoryIds": [
+          "US-04"
+        ],
+        "source": {
+          "segmentIds": [
+            "S010",
+            "S011"
+          ],
+          "quote": "If the answer changes a drawing or a spec, it needs a second set of eyes. … Okay, so the review rule might depend on whether the response changes the design."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S010",
+            "S011"
+          ]
+        }
+      },
+      {
+        "id": "Q-03",
+        "question": "How is an RFI's due date set? Is it entered manually per RFI, or calculated from a per-project contractual response period of seven or ten calendar days?",
+        "askWho": "Ben Achterberg and project managers",
+        "whyItMatters": "The two-day reminder and the overdue notification both depend on a correct due date. The response period varies by contract.",
+        "relatedStoryIds": [
+          "US-02",
+          "US-03"
+        ],
+        "source": {
+          "segmentIds": [
+            "S003"
+          ],
+          "quote": "And the contract usually gives us seven or ten calendar days to respond."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S003"
+          ]
+        }
+      },
+      {
+        "id": "Q-04",
+        "question": "How is 'the right reviewer' for a submittal chosen, and who does the routing?",
+        "askWho": "Sofia Marquez",
+        "whyItMatters": "US-05 routes submittals to a reviewer, but no routing rule or responsible role was named.",
+        "relatedStoryIds": [
+          "US-05"
+        ],
+        "source": {
+          "segmentIds": [
+            "S012"
+          ],
+          "quote": "we log it, route it to the right reviewer, and return it with a stamp."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "Q-05",
+        "question": "Who is responsible for logging incoming RFIs and submittals in Waypoint? Is it Sofia's team?",
+        "askWho": "Sofia Marquez and Grace Liu",
+        "whyItMatters": "Today RFIs are logged only 'when someone remembers'. The coordinator role in US-01, US-05, US-07 and US-08 was never named by stakeholders.",
+        "relatedStoryIds": [
+          "US-01",
+          "US-05",
+          "US-07",
+          "US-08"
+        ],
+        "source": {
+          "segmentIds": [
+            "S002",
+            "S022"
+          ],
+          "quote": "we log them in a shared spreadsheet when someone remembers."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S002"
+          ]
+        }
+      },
+      {
+        "id": "Q-06",
+        "question": "How is the PM for each project identified in Waypoint so overdue notifications reach the right person?",
+        "askWho": "Ben Achterberg and project managers",
+        "whyItMatters": "US-03 notifies the project manager, but nobody said how a PM is assigned to a project.",
+        "relatedStoryIds": [
+          "US-03"
+        ],
+        "source": {
+          "segmentIds": [
+            "S007"
+          ],
+          "quote": "if it goes overdue, the PM should get notified too, not just the engineer."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007"
+          ]
+        }
+      },
+      {
+        "id": "Q-07",
+        "question": "What must be available offline on the tablet: which projects, which fields, and whether attachments are included?",
+        "askWho": "Ben Achterberg",
+        "whyItMatters": "Offline viewing scope drives sync design and storage on the device. Only 'at least for viewing' was stated.",
+        "relatedStoryIds": [
+          "US-12"
+        ],
+        "source": {
+          "segmentIds": [
+            "S020"
+          ],
+          "quote": "Connectivity on some of our sites is terrible though, so it'd need to work offline, at least for viewing."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S020"
+          ]
+        }
+      },
+      {
+        "id": "Q-08",
+        "question": "Is the weekly report generated automatically on a schedule or on demand, and who produces and sends it?",
+        "askWho": "Ben Achterberg",
+        "whyItMatters": "US-11 needs a trigger and an owner for the weekly report sent to the contractor before the construction meeting.",
+        "relatedStoryIds": [
+          "US-11"
+        ],
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "A weekly list per project: open RFIs, overdue RFIs, submittals in review and how many days they've been sitting."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        }
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "C-01",
+        "topic": "Whether a second-engineer check is required on every RFI response",
+        "statements": [
+          {
+            "speaker": "Grace Liu",
+            "segmentId": "S008",
+            "quote": "Before a response goes back to the contractor, a second engineer should check it. Today that check happens maybe half the time.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Ben Achterberg",
+            "segmentId": "S009",
+            "quote": "A required second check on every single one will slow us down, and we're already late.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Grace Liu",
+            "segmentId": "S010",
+            "quote": "Then at least for anything that changes the design.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "",
+        "relatedStoryIds": [
+          "US-04"
+        ]
+      },
+      {
+        "id": "C-02",
+        "topic": "Record retention period after project closeout",
+        "statements": [
+          {
+            "speaker": "Grace Liu",
+            "segmentId": "S016",
+            "quote": "Company policy is to keep project records for seven years after project closeout.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Sofia Marquez",
+            "segmentId": "S017",
+            "quote": "But our state DOT contracts require ten years.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Grace Liu",
+            "segmentId": "S018",
+            "quote": "Then I'd rather keep everything for ten, but I'd need to check with legal about storage cost.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Should all records be kept for ten years, or should retention vary by contract type (seven years by default, ten for state DOT)? Legal needs to confirm, including storage cost.",
+        "relatedStoryIds": [
+          "US-10"
+        ]
+      },
+      {
+        "id": "C-03",
+        "topic": "Tablet and offline access versus a desktop-only phase one",
+        "statements": [
+          {
+            "speaker": "Ben Achterberg",
+            "segmentId": "S020",
+            "quote": "I'd love to look up an RFI or a submittal status on my tablet while I'm walking the site with the contractor.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Alex Moreno",
+            "segmentId": "S021",
+            "quote": "In the first session IT said phase one is desktop web only, so I'll flag the tablet and offline need against that.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Is offline tablet viewing in scope for phase one, or deferred to a later phase?",
+        "relatedStoryIds": [
+          "US-12"
+        ]
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "A-01",
+        "assumption": "A 200 MB per-file limit is enough for all submittal packages. It is an estimate 'to be safe', based on one 180 MB steel package.",
+        "riskIfWrong": "Larger packages would be rejected, pushing contractors back to expiring download links. Storage and upload sizing may also be wrong.",
+        "validateWith": "Sofia Marquez and Ben Achterberg, using historical package sizes",
+        "relatedStoryIds": [
+          "US-08"
+        ],
+        "source": {
+          "segmentIds": [
+            "S013",
+            "S015"
+          ],
+          "quote": "I had a steel package last month that was a 180 megabyte PDF. … Yes, I'd say up to 200 megabytes per file to be safe."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S013",
+            "S015"
+          ]
+        }
+      },
+      {
+        "id": "A-02",
+        "assumption": "Phase one is desktop web only. This was reported secondhand from IT in the first session and was not confirmed by anyone present.",
+        "riskIfWrong": "Platform scope for US-12 and NFR-04 could be planned incorrectly.",
+        "validateWith": "IT",
+        "relatedStoryIds": [
+          "US-12"
+        ],
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "In the first session IT said phase one is desktop web only"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "A-03",
+        "assumption": "Contractors will not log in to any system, so a PDF export is needed. This sits in tension with contractors asking for a portal.",
+        "riskIfWrong": "Either the PDF export or the portal could be built on a wrong premise about contractor behavior.",
+        "validateWith": "Sofia Marquez and project managers, with contractor feedback",
+        "relatedStoryIds": [
+          "US-11",
+          "US-13"
+        ],
+        "source": {
+          "segmentIds": [
+            "S026",
+            "S022"
+          ],
+          "quote": "And export to PDF, because the contractor won't log in to anything."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S026"
+          ]
+        }
+      },
+      {
+        "id": "A-04",
+        "assumption": "State DOT contracts require ten-year retention. This was stated by one stakeholder and has not been verified by legal.",
+        "riskIfWrong": "The retention rule could be non-compliant or unnecessarily costly.",
+        "validateWith": "Legal",
+        "relatedStoryIds": [
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S017",
+            "S018"
+          ],
+          "quote": "But our state DOT contracts require ten years."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S017"
+          ]
+        }
+      },
+      {
+        "id": "A-05",
+        "assumption": "The contractor's RFI number is always known when the RFI is logged and fits a per-project sequence.",
+        "riskIfWrong": "Numbering could conflict with the system sequence or with duplicate or missing contractor numbers.",
+        "validateWith": "Sofia Marquez",
+        "relatedStoryIds": [
+          "US-01"
+        ],
+        "source": {
+          "segmentIds": [
+            "S005"
+          ],
+          "quote": "The numbering is per project, RFI 001, 002 and so on, and it has to match what the contractor uses."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S005"
+          ]
+        }
+      }
+    ]
+  },
+  "deliveries": []
+}

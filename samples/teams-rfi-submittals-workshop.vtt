@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:03.120 --> 00:00:14.480
+<v Alex Moreno>Thanks for joining. This is the second Waypoint workshop. Today is about RFIs and submittals during construction. I'd like to walk through how they flow today and where things break.</v>
+
+00:00:15.010 --> 00:00:31.900
+<v Grace Liu>Sure. From the QA side, the short version is that we miss response deadlines. Contractors send RFIs by email, they land in whatever inbox, and we log them in a shared spreadsheet when someone remembers.</v>
+
+00:00:32.300 --> 00:00:44.700
+<v Ben Achterberg>And the contract usually gives us seven or ten calendar days to respond. If we're late, the contractor can claim a delay. We've had two delay claims this year that started with a late RFI.</v>
+
+00:00:45.200 --> 00:00:52.100
+<v Alex Moreno>What information do you capture for each RFI today?</v>
+
+00:00:52.600 --> 00:01:12.400
+<v Sofia Marquez>Number, project, the question, who asked, date received, date due, who's assigned, and the response. Plus attachments, usually marked-up drawings or photos. The numbering is per project, RFI 001, 002 and so on, and it has to match what the contractor uses.</v>
+
+00:01:13.000 --> 00:01:20.500
+<v Alex Moreno>And what would help most with the deadlines?</v>
+
+00:01:21.100 --> 00:01:38.900
+<v Ben Achterberg>A log where every RFI has an owner and a due date, and a reminder two days before it's due. And if it goes overdue, the PM should get notified too, not just the engineer.</v>
+
+00:01:39.400 --> 00:01:51.200
+<v Grace Liu>I'd add one thing. Before a response goes back to the contractor, a second engineer should check it. Today that check happens maybe half the time.</v>
+
+00:01:51.800 --> 00:02:05.600
+<v Ben Achterberg>For RFIs that's a bit heavy, honestly. Most of them are simple clarifications. A required second check on every single one will slow us down, and we're already late.</v>
+
+00:02:06.100 --> 00:02:17.300
+<v Grace Liu>Then at least for anything that changes the design. If the answer changes a drawing or a spec, it needs a second set of eyes. That's not optional.</v>
+
+00:02:17.900 --> 00:02:24.800
+<v Alex Moreno>Okay, so the review rule might depend on whether the response changes the design. I'll capture that. Let's move to submittals.</v>
+
+00:02:25.400 --> 00:02:51.100
+<v Sofia Marquez>Submittals are shop drawings, product data, samples. The contractor sends a package, we log it, route it to the right reviewer, and return it with a stamp. The stamps are Approved, Approved as Noted, Revise and Resubmit, and Rejected. If it's Revise and Resubmit, the next version keeps the same number with a revision letter.</v>
+
+00:02:51.700 --> 00:03:06.200
+<v Ben Achterberg>The big pain is files. Shop drawing packages can be huge. I had a steel package last month that was a 180 megabyte PDF. Email bounces it, so they send a download link that expires.</v>
+
+00:03:06.800 --> 00:03:13.400
+<v Alex Moreno>So Waypoint would need to store files that size?</v>
+
+00:03:13.900 --> 00:03:24.000
+<v Sofia Marquez>Yes, I'd say up to 200 megabytes per file to be safe. And we need to keep every version, not just the latest.</v>
+
+00:03:24.500 --> 00:03:47.300
+<v Grace Liu>Which brings me to retention and audit. Every status change on an RFI or submittal needs to be logged, who did what and when, and it can't be edited. If there's a claim, our lawyers ask for the full history. Company policy is to keep project records for seven years after project closeout.</v>
+
+00:03:47.900 --> 00:04:04.600
+<v Sofia Marquez>For most projects, yes. But our state DOT contracts require ten years. So if we set seven across the board we'd be out of compliance on the DOT work.</v>
+
+00:04:05.100 --> 00:04:13.800
+<v Grace Liu>Hm. I didn't know that. Then I'd rather keep everything for ten, but I'd need to check with legal about storage cost.</v>
+
+00:04:14.300 --> 00:04:22.100
+<v Alex Moreno>I'll log that as something to confirm with legal. Ben, how do you work on site?</v>
+
+00:04:22.600 --> 00:04:44.900
+<v Ben Achterberg>I'm on site two or three days a week during construction. I'd love to look up an RFI or a submittal status on my tablet while I'm walking the site with the contractor. Connectivity on some of our sites is terrible though, so it'd need to work offline, at least for viewing.</v>
+
+00:04:45.400 --> 00:04:56.300
+<v Alex Moreno>Noted. In the first session IT said phase one is desktop web only, so I'll flag the tablet and offline need against that.</v>
+
+00:04:56.800 --> 00:05:10.200
+<v Sofia Marquez>One more thing. Contractors keep asking for a portal so they can submit RFIs and submittals directly and see status. That would save my team a lot of data entry.</v>
+
+00:05:10.700 --> 00:05:21.500
+<v Grace Liu>That's a big decision though. External users means security review, contracts, support. I wouldn't promise that to anyone yet.</v>
+
+00:05:22.000 --> 00:05:30.600
+<v Alex Moreno>Agreed, I'll capture it as an open question for leadership, not a commitment. Anything about reporting?</v>
+
+00:05:31.100 --> 00:05:46.400
+<v Ben Achterberg>A weekly list per project: open RFIs, overdue RFIs, submittals in review and how many days they've been sitting. I'd send that to the contractor before our weekly construction meeting.</v>
+
+00:05:46.900 --> 00:05:56.700
+<v Sofia Marquez>And export to PDF, because the contractor won't log in to anything.</v>
+
+00:05:57.200 --> 00:06:06.900
+<v Alex Moreno>Perfect. I'll send draft stories and open questions by Friday. Thank you all.</v>

@@ -1,0 +1,1843 @@
+{
+  "id": "demo-pm-workflows",
+  "createdAt": "2026-12-07T01:51:49.795Z",
+  "updatedAt": "2026-12-07T01:58:06.017Z",
+  "isSample": true,
+  "transcript": {
+    "title": "Waypoint discovery – PM workflows - 2026/11/17 09:00 MST",
+    "sourceName": "google-meet-pm-workflows.docx",
+    "format": "google-meet",
+    "attendees": [
+      "Alex Moreno",
+      "Dana Whitfield",
+      "Marcus Oyelaran",
+      "Priya Raman",
+      "Tom Kowalczyk"
+    ],
+    "segments": [
+      {
+        "id": "S001",
+        "speaker": "Alex Moreno",
+        "startSec": 0,
+        "text": "Okay, I think everyone's here. Thanks for making time. Quick context: this is the first discovery session for Waypoint, the internal project tracker. Today I want to understand how project managers track budget, hours and scope today, and where it hurts. I'll send a summary afterwards with open questions."
+      },
+      {
+        "id": "S002",
+        "speaker": "Dana Whitfield",
+        "startSec": 0,
+        "text": "Great. And just to frame it from the operations side, the reason we're doing this is simple. We found out about the Cedar Creek overrun three months after it happened. By the time anyone saw it, the design phase was already at 130 percent of budget."
+      },
+      {
+        "id": "S003",
+        "speaker": "Alex Moreno",
+        "startSec": 0,
+        "text": "How did you find out?"
+      },
+      {
+        "id": "S004",
+        "speaker": "Dana Whitfield",
+        "startSec": 0,
+        "text": "Accounting runs a job cost report at month end. Somebody exports it to Excel, the PM looks at it when they have time, which is never. So the information exists, it's just late and it's buried."
+      },
+      {
+        "id": "S005",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 0,
+        "text": "Yeah, that's my life. I have eleven active projects in transportation. Every month I get the export, I copy the numbers into my own spreadsheet, and then I compare against the fee for each phase. It takes me most of a Friday."
+      },
+      {
+        "id": "S006",
+        "speaker": "Alex Moreno",
+        "startSec": 0,
+        "text": "When you say phase, what does that look like?"
+      },
+      {
+        "id": "S007",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 0,
+        "text": "Standard for us is study, preliminary design, final design, bidding, and construction administration. Each phase has its own fee and its own budget in hours and dollars."
+      },
+      {
+        "id": "S008",
+        "speaker": "Priya Raman",
+        "startSec": 0,
+        "text": "Same in water resources, although some of my contracts split final design into 60 and 90 percent submittals. So the phase list needs to be flexible per project."
+      },
+      {
+        "id": "S009",
+        "speaker": "Alex Moreno",
+        "startSec": 0,
+        "text": "Got it. So what would you want to see instead of the spreadsheet?"
+      },
+      {
+        "id": "S010",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 0,
+        "text": "Honestly, one screen per project. Budget versus spent for each phase, and the percent complete next to it. And I want it to warn me before I'm in trouble, not after."
+      },
+      {
+        "id": "S011",
+        "speaker": "Alex Moreno",
+        "startSec": 0,
+        "text": "Warn you how, and when?"
+      },
+      {
+        "id": "S012",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 0,
+        "text": "An email or a notification when a phase hits 75 percent of its budget. That gives me time to talk to the client about a change order."
+      },
+      {
+        "id": "S013",
+        "speaker": "Dana Whitfield",
+        "startSec": 300,
+        "text": "I'd push back a little on 75. If we alert at 75 percent on 140 projects, people will start ignoring it. I'd rather alert at 90 percent so it actually means something. We already have alarm fatigue with the safety system."
+      },
+      {
+        "id": "S014",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 300,
+        "text": "By 90 it's too late for a change order conversation. The client needs lead time."
+      },
+      {
+        "id": "S015",
+        "speaker": "Alex Moreno",
+        "startSec": 300,
+        "text": "Okay, I'll capture that as an open point. It sounds like the threshold might need to be configurable, but I'll confirm who decides the default."
+      },
+      {
+        "id": "S016",
+        "speaker": "Dana Whitfield",
+        "startSec": 300,
+        "text": "Fair."
+      },
+      {
+        "id": "S017",
+        "speaker": "Alex Moreno",
+        "startSec": 300,
+        "text": "Let's talk about hours. How do people record time today?"
+      },
+      {
+        "id": "S018",
+        "speaker": "Priya Raman",
+        "startSec": 300,
+        "text": "Office staff use the timesheet module in the accounting system, by project and phase. Field staff, the inspectors and survey crews, fill in paper timesheets and the admin team types them in on Monday. So hours from the field are always at least a week behind."
+      },
+      {
+        "id": "S019",
+        "speaker": "Dana Whitfield",
+        "startSec": 300,
+        "text": "And timesheets are due every Friday by 5 pm. That's the policy. The problem is enforcement."
+      },
+      {
+        "id": "S020",
+        "speaker": "Priya Raman",
+        "startSec": 300,
+        "text": "Right, and that's why I think Waypoint needs mobile time entry. If the crews could enter hours on their phones at the end of the day, the data would be current and admin wouldn't retype anything."
+      },
+      {
+        "id": "S021",
+        "speaker": "Tom Kowalczyk",
+        "startSec": 300,
+        "text": "I have to be the bad guy here. Mobile is not in phase one. We don't have budget for a native app, and we haven't decided on device management for personal phones. Phase one is desktop web only."
+      },
+      {
+        "id": "S022",
+        "speaker": "Priya Raman",
+        "startSec": 300,
+        "text": "Even a mobile-friendly web page would help, it doesn't have to be an app."
+      },
+      {
+        "id": "S023",
+        "speaker": "Tom Kowalczyk",
+        "startSec": 300,
+        "text": "Maybe. But I can't commit to that today."
+      },
+      {
+        "id": "S024",
+        "speaker": "Alex Moreno",
+        "startSec": 300,
+        "text": "Understood. I'll note that field time entry is a need, and that the delivery channel is undecided. Tom, from the IT side, what are the non-negotiables?"
+      },
+      {
+        "id": "S025",
+        "speaker": "Tom Kowalczyk",
+        "startSec": 600,
+        "text": "Three things. Single sign-on with our Microsoft 365 accounts, no separate passwords. Role-based access, so PMs only see their own projects and principals see everything. And it has to be fast. The current accounting portal takes ten seconds to open a report. I want the dashboard to load in under three seconds."
+      },
+      {
+        "id": "S026",
+        "speaker": "Alex Moreno",
+        "startSec": 600,
+        "text": "For the data, where would Waypoint get budget and actuals from?"
+      },
+      {
+        "id": "S027",
+        "speaker": "Tom Kowalczyk",
+        "startSec": 600,
+        "text": "From the accounting system. I'm assuming it has an API we can pull from nightly, but I haven't checked with the vendor yet."
+      },
+      {
+        "id": "S028",
+        "speaker": "Dana Whitfield",
+        "startSec": 600,
+        "text": "Nightly is fine. Nobody needs real time for budgets."
+      },
+      {
+        "id": "S029",
+        "speaker": "Alex Moreno",
+        "startSec": 600,
+        "text": "Okay. Change orders. How are those tracked?"
+      },
+      {
+        "id": "S030",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 600,
+        "text": "Badly. I have a Word template, I email it to the client, and then I wait. Half the time I don't know if the client approved it, and accounting doesn't know the fee changed until the invoice is wrong."
+      },
+      {
+        "id": "S031",
+        "speaker": "Alex Moreno",
+        "startSec": 600,
+        "text": "What would good look like?"
+      },
+      {
+        "id": "S032",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 600,
+        "text": "Log the change order in Waypoint with the amount and the phase it affects, track the status, draft, sent, approved or rejected, and when it's approved the phase budget updates automatically."
+      },
+      {
+        "id": "S033",
+        "speaker": "Priya Raman",
+        "startSec": 600,
+        "text": "And keep the client's approval email or the signed PDF attached to it. Auditors ask for that."
+      },
+      {
+        "id": "S034",
+        "speaker": "Alex Moreno",
+        "startSec": 600,
+        "text": "Who can approve that budget change internally?"
+      },
+      {
+        "id": "S035",
+        "speaker": "Dana Whitfield",
+        "startSec": 600,
+        "text": "The PM proposes and the principal in charge approves. That's how re-baselining should work."
+      },
+      {
+        "id": "S036",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 600,
+        "text": "That's not how it works today, though. Today finance just updates it whenever they get the signed contract amendment."
+      },
+      {
+        "id": "S037",
+        "speaker": "Dana Whitfield",
+        "startSec": 600,
+        "text": "Which is exactly the problem we're fixing."
+      },
+      {
+        "id": "S038",
+        "speaker": "Alex Moreno",
+        "startSec": 900,
+        "text": "Let me check scale. Roughly how many active projects and users are we talking about?"
+      },
+      {
+        "id": "S039",
+        "speaker": "Dana Whitfield",
+        "startSec": 900,
+        "text": "About 140 active projects at any time. Maybe 35 PMs and principals who'd use the dashboard daily, and around 180 staff entering time."
+      },
+      {
+        "id": "S040",
+        "speaker": "Alex Moreno",
+        "startSec": 900,
+        "text": "And reporting, anything leadership needs?"
+      },
+      {
+        "id": "S041",
+        "speaker": "Dana Whitfield",
+        "startSec": 900,
+        "text": "A monthly portfolio view. All projects, red, yellow, green, sorted by risk. I present that to the partners on the first Monday of each month. Right now that slide takes me a full day to build."
+      },
+      {
+        "id": "S042",
+        "speaker": "Alex Moreno",
+        "startSec": 900,
+        "text": "What makes a project red?"
+      },
+      {
+        "id": "S043",
+        "speaker": "Dana Whitfield",
+        "startSec": 900,
+        "text": "Good question. Probably any phase over budget, or forecast to finish over budget. We've never formally defined it."
+      },
+      {
+        "id": "S044",
+        "speaker": "Alex Moreno",
+        "startSec": 900,
+        "text": "I'll add that to the open questions. Last one from me: what would make you say Waypoint failed?"
+      },
+      {
+        "id": "S045",
+        "speaker": "Marcus Oyelaran",
+        "startSec": 900,
+        "text": "If I still need my spreadsheet."
+      },
+      {
+        "id": "S046",
+        "speaker": "Priya Raman",
+        "startSec": 900,
+        "text": "If field hours are still a week late."
+      },
+      {
+        "id": "S047",
+        "speaker": "Tom Kowalczyk",
+        "startSec": 900,
+        "text": "If it's another system with its own password."
+      },
+      {
+        "id": "S048",
+        "speaker": "Dana Whitfield",
+        "startSec": 900,
+        "text": "If I find out about the next overrun from accounting instead of from Waypoint."
+      },
+      {
+        "id": "S049",
+        "speaker": "Alex Moreno",
+        "startSec": 900,
+        "text": "That's really helpful. I'll send the summary, the draft user stories and the open questions by Thursday. Thanks everyone."
+      }
+    ],
+    "durationSec": 1122,
+    "wordCount": 1010
+  },
+  "run": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "startedAt": "2026-12-07T01:51:56.832Z",
+    "completedAt": "2026-12-07T01:54:27.396Z",
+    "durationMs": 150564,
+    "inputTokens": 14457,
+    "outputTokens": 18033,
+    "estimatedCostUsd": 0.41848799999999997,
+    "servedByFallback": false
+  },
+  "extraction": {
+    "meetingTitle": "Waypoint discovery – PM workflows",
+    "meetingSummary": "First discovery session for Waypoint, the internal project tracker, to understand how project managers track budget, hours, scope and change orders today and where it hurts. The main needs are a per-project phase budget dashboard with early overrun alerts, change order tracking with principal approval, a monthly portfolio risk view, and timely field hours, all behind Microsoft 365 single sign-on with role-based access. Pending decisions include the default alert threshold (75 vs 90 percent), the delivery channel for field time entry, the definition of red/yellow/green status, and confirmation of the accounting system API.",
+    "requirements": [
+      {
+        "id": "FR-01",
+        "type": "functional",
+        "area": "Budget tracking",
+        "statement": "The system shall provide one screen per project showing, for each phase, the budget versus amount spent and the percent complete.",
+        "source": {
+          "segmentIds": [
+            "S010"
+          ],
+          "quote": "one screen per project. Budget versus spent for each phase, and the percent complete next to it."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S010"
+          ]
+        }
+      },
+      {
+        "id": "FR-02",
+        "type": "functional",
+        "area": "Project setup",
+        "statement": "The system shall allow the phase list to be defined per project, with each phase holding its own fee and its own budget in hours and dollars.",
+        "source": {
+          "segmentIds": [
+            "S007",
+            "S008"
+          ],
+          "quote": "Each phase has its own fee and its own budget in hours and dollars. … So the phase list needs to be flexible per project."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007",
+            "S008"
+          ]
+        }
+      },
+      {
+        "id": "FR-03",
+        "type": "functional",
+        "area": "Budget alerts",
+        "statement": "The system shall send the project manager an email or notification when a phase reaches a set percentage of its budget [threshold TBD: stakeholders disagree between 75 and 90 percent].",
+        "source": {
+          "segmentIds": [
+            "S012",
+            "S013"
+          ],
+          "quote": "An email or a notification when a phase hits 75 percent of its budget. … I'd rather alert at 90 percent so it actually means something."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012",
+            "S013"
+          ]
+        }
+      },
+      {
+        "id": "FR-04",
+        "type": "functional",
+        "area": "Time entry",
+        "statement": "The system shall let field staff (inspectors and survey crews) record their hours by project and phase at the end of the day so admin staff no longer retype paper timesheets [delivery channel TBD].",
+        "source": {
+          "segmentIds": [
+            "S018",
+            "S020"
+          ],
+          "quote": "hours from the field are always at least a week behind … If the crews could enter hours on their phones at the end of the day, the data would be current"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018",
+            "S020"
+          ]
+        }
+      },
+      {
+        "id": "FR-05",
+        "type": "functional",
+        "area": "Change orders",
+        "statement": "The system shall let a project manager log a change order with its amount and affected phase and track its status as draft, sent, approved or rejected.",
+        "source": {
+          "segmentIds": [
+            "S032"
+          ],
+          "quote": "Log the change order in Waypoint with the amount and the phase it affects, track the status, draft, sent, approved or rejected"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S032"
+          ]
+        }
+      },
+      {
+        "id": "FR-06",
+        "type": "functional",
+        "area": "Change orders",
+        "statement": "The system shall allow the client's approval email or signed PDF to be attached to a change order and retrieved for audit.",
+        "source": {
+          "segmentIds": [
+            "S033"
+          ],
+          "quote": "And keep the client's approval email or the signed PDF attached to it. Auditors ask for that."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S033"
+          ]
+        }
+      },
+      {
+        "id": "FR-07",
+        "type": "functional",
+        "area": "Change orders",
+        "statement": "The system shall automatically update the affected phase budget when a change order is approved.",
+        "source": {
+          "segmentIds": [
+            "S032"
+          ],
+          "quote": "when it's approved the phase budget updates automatically."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S032"
+          ]
+        }
+      },
+      {
+        "id": "FR-08",
+        "type": "functional",
+        "area": "Budget re-baselining",
+        "statement": "The system shall require that a phase budget change proposed by the project manager is approved by the principal in charge before the budget is re-baselined.",
+        "source": {
+          "segmentIds": [
+            "S035",
+            "S037"
+          ],
+          "quote": "The PM proposes and the principal in charge approves. That's how re-baselining should work. … Which is exactly the problem we're fixing."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S035",
+            "S037"
+          ]
+        }
+      },
+      {
+        "id": "FR-09",
+        "type": "functional",
+        "area": "Portfolio reporting",
+        "statement": "The system shall provide a monthly portfolio view listing all projects with a red, yellow or green status, sorted by risk [status criteria TBD].",
+        "source": {
+          "segmentIds": [
+            "S041",
+            "S043"
+          ],
+          "quote": "A monthly portfolio view. All projects, red, yellow, green, sorted by risk. … We've never formally defined it."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S041",
+            "S043"
+          ]
+        }
+      },
+      {
+        "id": "NFR-01",
+        "type": "non_functional",
+        "area": "Security",
+        "statement": "The system shall authenticate users through single sign-on with the company's Microsoft 365 accounts, with no separate Waypoint passwords.",
+        "source": {
+          "segmentIds": [
+            "S025",
+            "S047"
+          ],
+          "quote": "Single sign-on with our Microsoft 365 accounts, no separate passwords. … If it's another system with its own password."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025",
+            "S047"
+          ]
+        }
+      },
+      {
+        "id": "NFR-02",
+        "type": "non_functional",
+        "area": "Access control",
+        "statement": "The system shall enforce role-based access so that project managers see only their own projects and principals see all projects.",
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "Role-based access, so PMs only see their own projects and principals see everything."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        }
+      },
+      {
+        "id": "NFR-03",
+        "type": "non_functional",
+        "area": "Performance",
+        "statement": "The system shall load the dashboard in under three seconds.",
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "I want the dashboard to load in under three seconds."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        }
+      },
+      {
+        "id": "NFR-04",
+        "type": "non_functional",
+        "area": "Integration",
+        "statement": "The system shall import budget and actuals from the accounting system at least nightly [API availability to be confirmed with vendor].",
+        "source": {
+          "segmentIds": [
+            "S027",
+            "S028"
+          ],
+          "quote": "From the accounting system. I'm assuming it has an API we can pull from nightly … Nightly is fine. Nobody needs real time for budgets."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S027",
+            "S028"
+          ]
+        }
+      },
+      {
+        "id": "NFR-05",
+        "type": "non_functional",
+        "area": "Platform",
+        "statement": "The system shall be delivered in phase one as a desktop web application only, with mobile excluded from phase one.",
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "Mobile is not in phase one. … Phase one is desktop web only."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "NFR-06",
+        "type": "non_functional",
+        "area": "Scalability",
+        "statement": "The system shall support about 140 active projects, about 35 daily dashboard users (PMs and principals) and around 180 staff entering time.",
+        "source": {
+          "segmentIds": [
+            "S039"
+          ],
+          "quote": "About 140 active projects at any time. Maybe 35 PMs and principals who'd use the dashboard daily, and around 180 staff entering time."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S039"
+          ]
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "US-01",
+        "title": "Project phase budget dashboard",
+        "asA": "project manager",
+        "iWant": "one screen per project showing budget versus spent and percent complete for each phase",
+        "soThat": "I no longer spend most of a Friday copying the monthly export into my own spreadsheet",
+        "acceptanceCriteria": [
+          {
+            "given": "a project with defined phases and imported actuals",
+            "when": "the project manager opens the project screen",
+            "then": "each phase shows its budget, amount spent and percent complete on one screen"
+          },
+          {
+            "given": "a project manager assigned to a project",
+            "when": "they open its dashboard",
+            "then": "the dashboard loads in under three seconds"
+          },
+          {
+            "given": "phase budgets in both hours and dollars",
+            "when": "the project screen is displayed",
+            "then": "budget versus spent is shown for hours and for dollars per phase"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "This is the core pain: Marcus said Waypoint fails 'If I still need my spreadsheet'.",
+        "requirementIds": [
+          "FR-01",
+          "NFR-03"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S005",
+            "S010",
+            "S045"
+          ],
+          "quote": "I copy the numbers into my own spreadsheet … It takes me most of a Friday. … one screen per project. … If I still need my spreadsheet."
+        },
+        "blockedByQuestionIds": [
+          "Q-04"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S005",
+            "S010",
+            "S045"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Project phase budget dashboard",
+          "asA": "project manager",
+          "iWant": "one screen per project showing budget versus spent and percent complete for each phase",
+          "soThat": "I no longer spend most of a Friday copying the monthly export into my own spreadsheet",
+          "acceptanceCriteria": [
+            {
+              "given": "a project with defined phases and imported actuals",
+              "when": "the project manager opens the project screen",
+              "then": "each phase shows its budget, amount spent and percent complete on one screen"
+            },
+            {
+              "given": "a project manager assigned to a project",
+              "when": "they open its dashboard",
+              "then": "the dashboard loads in under three seconds"
+            },
+            {
+              "given": "phase budgets in both hours and dollars",
+              "when": "the project screen is displayed",
+              "then": "budget versus spent is shown for hours and for dollars per phase"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-02",
+        "title": "Define flexible phases per project",
+        "asA": "project manager in water resources",
+        "iWant": "to define the phase list for each project, such as splitting final design into 60 and 90 percent submittals",
+        "soThat": "phase budgets match how my contracts are actually structured",
+        "acceptanceCriteria": [
+          {
+            "given": "a new project",
+            "when": "the project manager sets up its phases",
+            "then": "they can add, name and order phases specific to that project"
+          },
+          {
+            "given": "a project phase",
+            "when": "it is saved",
+            "then": "it holds its own fee and its own budget in hours and dollars"
+          },
+          {
+            "given": "a project using the standard phase list",
+            "when": "another project splits final design into 60 and 90 percent submittals",
+            "then": "each project keeps its own phase list independently"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Phase-level budgets are the basis of tracking and Priya stated the phase list needs to be flexible per project.",
+        "requirementIds": [
+          "FR-02"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S007",
+            "S008"
+          ],
+          "quote": "some of my contracts split final design into 60 and 90 percent submittals. So the phase list needs to be flexible per project."
+        },
+        "blockedByQuestionIds": [
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S008"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Define flexible phases per project",
+          "asA": "project manager in water resources",
+          "iWant": "to define the phase list for each project, such as splitting final design into 60 and 90 percent submittals",
+          "soThat": "phase budgets match how my contracts are actually structured",
+          "acceptanceCriteria": [
+            {
+              "given": "a new project",
+              "when": "the project manager sets up its phases",
+              "then": "they can add, name and order phases specific to that project"
+            },
+            {
+              "given": "a project phase",
+              "when": "it is saved",
+              "then": "it holds its own fee and its own budget in hours and dollars"
+            },
+            {
+              "given": "a project using the standard phase list",
+              "when": "another project splits final design into 60 and 90 percent submittals",
+              "then": "each project keeps its own phase list independently"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-03",
+        "title": "Phase budget threshold alert",
+        "asA": "project manager",
+        "iWant": "an email or notification when a phase reaches a set share of its budget",
+        "soThat": "I have time to talk to the client about a change order before the phase overruns",
+        "acceptanceCriteria": [
+          {
+            "given": "a phase with a budget",
+            "when": "spent reaches [threshold TBD: stakeholders disagree, 75 vs 90 percent] of its budget",
+            "then": "the project manager receives an email or notification"
+          },
+          {
+            "given": "a phase whose spent is below [threshold TBD: stakeholders disagree]",
+            "when": "the nightly data import completes",
+            "then": "no alert is sent for that phase"
+          },
+          {
+            "given": "an alert is sent",
+            "when": "the project manager opens it",
+            "then": "it identifies the project, the phase and the percent of budget spent"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Early warning is the reason for the project: Dana said failure is finding out about the next overrun from accounting instead of Waypoint.",
+        "requirementIds": [
+          "FR-03"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S012",
+            "S013",
+            "S014",
+            "S048"
+          ],
+          "quote": "That gives me time to talk to the client about a change order. … I'd rather alert at 90 percent … By 90 it's too late for a change order conversation."
+        },
+        "blockedByQuestionIds": [
+          "Q-01",
+          "Q-02",
+          "C-01"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S012",
+            "S013",
+            "S014"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Phase budget threshold alert",
+          "asA": "project manager",
+          "iWant": "an email or notification when a phase reaches a set share of its budget",
+          "soThat": "I have time to talk to the client about a change order before the phase overruns",
+          "acceptanceCriteria": [
+            {
+              "given": "a phase with a budget",
+              "when": "spent reaches [threshold TBD: stakeholders disagree, 75 vs 90 percent] of its budget",
+              "then": "the project manager receives an email or notification"
+            },
+            {
+              "given": "a phase whose spent is below [threshold TBD: stakeholders disagree]",
+              "when": "the nightly data import completes",
+              "then": "no alert is sent for that phase"
+            },
+            {
+              "given": "an alert is sent",
+              "when": "the project manager opens it",
+              "then": "it identifies the project, the phase and the percent of budget spent"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-04",
+        "title": "Log and track change orders",
+        "asA": "project manager",
+        "iWant": "to log a change order with its amount and affected phase and track its status through draft, sent, approved or rejected",
+        "soThat": "I know whether the client approved it and accounting knows the fee changed before the invoice is wrong",
+        "acceptanceCriteria": [
+          {
+            "given": "an active project",
+            "when": "the project manager logs a change order",
+            "then": "it is saved with an amount, an affected phase and status draft"
+          },
+          {
+            "given": "a change order",
+            "when": "the project manager updates its status",
+            "then": "the status can be set to draft, sent, approved or rejected and the current status is visible on the project"
+          },
+          {
+            "given": "a change order is approved",
+            "when": "the approval is recorded",
+            "then": "the affected phase budget updates automatically"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Marcus described change order tracking as done 'Badly' with wrong invoices as a result, and Dana said it is exactly the problem being fixed.",
+        "requirementIds": [
+          "FR-05",
+          "FR-07"
+        ],
+        "investConcerns": [
+          "not_independent"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S030",
+            "S032"
+          ],
+          "quote": "Half the time I don't know if the client approved it, and accounting doesn't know the fee changed until the invoice is wrong."
+        },
+        "blockedByQuestionIds": [
+          "Q-05",
+          "C-03"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S030"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Log and track change orders",
+          "asA": "project manager",
+          "iWant": "to log a change order with its amount and affected phase and track its status through draft, sent, approved or rejected",
+          "soThat": "I know whether the client approved it and accounting knows the fee changed before the invoice is wrong",
+          "acceptanceCriteria": [
+            {
+              "given": "an active project",
+              "when": "the project manager logs a change order",
+              "then": "it is saved with an amount, an affected phase and status draft"
+            },
+            {
+              "given": "a change order",
+              "when": "the project manager updates its status",
+              "then": "the status can be set to draft, sent, approved or rejected and the current status is visible on the project"
+            },
+            {
+              "given": "a change order is approved",
+              "when": "the approval is recorded",
+              "then": "the affected phase budget updates automatically"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-05",
+        "title": "Attach client approval evidence",
+        "asA": "project manager",
+        "iWant": "to attach the client's approval email or signed PDF to a change order",
+        "soThat": "we can show auditors the client approval",
+        "acceptanceCriteria": [
+          {
+            "given": "a logged change order",
+            "when": "the project manager uploads the client's approval email or signed PDF",
+            "then": "the file is stored with that change order"
+          },
+          {
+            "given": "a change order with an attachment",
+            "when": "anyone with access to the project opens the change order",
+            "then": "they can view or download the attached approval"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Priya said auditors ask for this evidence, making it a compliance need.",
+        "requirementIds": [
+          "FR-06"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S033"
+          ],
+          "quote": "And keep the client's approval email or the signed PDF attached to it. Auditors ask for that."
+        },
+        "blockedByQuestionIds": [],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S033"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Attach client approval evidence",
+          "asA": "project manager",
+          "iWant": "to attach the client's approval email or signed PDF to a change order",
+          "soThat": "we can show auditors the client approval",
+          "acceptanceCriteria": [
+            {
+              "given": "a logged change order",
+              "when": "the project manager uploads the client's approval email or signed PDF",
+              "then": "the file is stored with that change order"
+            },
+            {
+              "given": "a change order with an attachment",
+              "when": "anyone with access to the project opens the change order",
+              "then": "they can view or download the attached approval"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-06",
+        "title": "Principal approves budget re-baseline",
+        "asA": "principal in charge",
+        "iWant": "to approve phase budget changes proposed by the project manager before they take effect",
+        "soThat": "budgets are re-baselined through a controlled approval rather than finance updating them whenever an amendment arrives",
+        "acceptanceCriteria": [
+          {
+            "given": "a project manager proposes a phase budget change",
+            "when": "it is submitted",
+            "then": "the phase budget is not changed until the principal in charge approves"
+          },
+          {
+            "given": "a pending budget change",
+            "when": "the principal in charge approves it",
+            "then": "the phase budget is updated to the new baseline"
+          },
+          {
+            "given": "a pending budget change",
+            "when": "the principal in charge rejects it",
+            "then": "the phase budget stays unchanged"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Dana stated this is how re-baselining should work and that the current finance-driven update is 'exactly the problem we're fixing'.",
+        "requirementIds": [
+          "FR-08",
+          "FR-07"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S035",
+            "S036",
+            "S037"
+          ],
+          "quote": "The PM proposes and the principal in charge approves. … Today finance just updates it whenever they get the signed contract amendment. … Which is exactly the problem we're fixing."
+        },
+        "blockedByQuestionIds": [
+          "Q-05",
+          "C-03",
+          "C-04"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S035",
+            "S036",
+            "S037"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Principal approves budget re-baseline",
+          "asA": "principal in charge",
+          "iWant": "to approve phase budget changes proposed by the project manager before they take effect",
+          "soThat": "budgets are re-baselined through a controlled approval rather than finance updating them whenever an amendment arrives",
+          "acceptanceCriteria": [
+            {
+              "given": "a project manager proposes a phase budget change",
+              "when": "it is submitted",
+              "then": "the phase budget is not changed until the principal in charge approves"
+            },
+            {
+              "given": "a pending budget change",
+              "when": "the principal in charge approves it",
+              "then": "the phase budget is updated to the new baseline"
+            },
+            {
+              "given": "a pending budget change",
+              "when": "the principal in charge rejects it",
+              "then": "the phase budget stays unchanged"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-07",
+        "title": "Monthly portfolio risk view",
+        "asA": "operations lead",
+        "iWant": "a monthly portfolio view of all projects marked red, yellow or green and sorted by risk",
+        "soThat": "I can present to the partners on the first Monday of each month without spending a full day building the slide",
+        "acceptanceCriteria": [
+          {
+            "given": "all active projects",
+            "when": "the operations lead opens the portfolio view",
+            "then": "every project is listed with a red, yellow or green status"
+          },
+          {
+            "given": "a project meeting [red criteria TBD: not yet defined, e.g. any phase over budget or forecast over budget]",
+            "when": "the portfolio view is generated",
+            "then": "the project is shown as red"
+          },
+          {
+            "given": "the portfolio view",
+            "when": "it is displayed",
+            "then": "projects are sorted by risk with red first"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "Leadership reporting saves Dana a full day monthly but was not named a non-negotiable and its status rules are undefined.",
+        "requirementIds": [
+          "FR-09"
+        ],
+        "investConcerns": [
+          "not_testable"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S041",
+            "S043"
+          ],
+          "quote": "I present that to the partners on the first Monday of each month. Right now that slide takes me a full day to build. … We've never formally defined it."
+        },
+        "blockedByQuestionIds": [
+          "Q-03",
+          "Q-04",
+          "Q-08"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S041",
+            "S043"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Monthly portfolio risk view",
+          "asA": "operations lead",
+          "iWant": "a monthly portfolio view of all projects marked red, yellow or green and sorted by risk",
+          "soThat": "I can present to the partners on the first Monday of each month without spending a full day building the slide",
+          "acceptanceCriteria": [
+            {
+              "given": "all active projects",
+              "when": "the operations lead opens the portfolio view",
+              "then": "every project is listed with a red, yellow or green status"
+            },
+            {
+              "given": "a project meeting [red criteria TBD: not yet defined, e.g. any phase over budget or forecast over budget]",
+              "when": "the portfolio view is generated",
+              "then": "the project is shown as red"
+            },
+            {
+              "given": "the portfolio view",
+              "when": "it is displayed",
+              "then": "projects are sorted by risk with red first"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-08",
+        "title": "Sign in with Microsoft 365",
+        "asA": "project manager",
+        "iWant": "to sign in to Waypoint with my Microsoft 365 account",
+        "soThat": "I don't need another system with its own password",
+        "acceptanceCriteria": [
+          {
+            "given": "a staff member with a company Microsoft 365 account",
+            "when": "they open Waypoint",
+            "then": "they are signed in through single sign-on without a separate Waypoint password"
+          },
+          {
+            "given": "a person without a company Microsoft 365 account",
+            "when": "they try to open Waypoint",
+            "then": "access is denied"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Tom listed single sign-on as an IT non-negotiable and a failure condition.",
+        "requirementIds": [
+          "NFR-01"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S025",
+            "S047"
+          ],
+          "quote": "Single sign-on with our Microsoft 365 accounts, no separate passwords. … If it's another system with its own password."
+        },
+        "blockedByQuestionIds": [],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025",
+            "S047"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Sign in with Microsoft 365",
+          "asA": "project manager",
+          "iWant": "to sign in to Waypoint with my Microsoft 365 account",
+          "soThat": "I don't need another system with its own password",
+          "acceptanceCriteria": [
+            {
+              "given": "a staff member with a company Microsoft 365 account",
+              "when": "they open Waypoint",
+              "then": "they are signed in through single sign-on without a separate Waypoint password"
+            },
+            {
+              "given": "a person without a company Microsoft 365 account",
+              "when": "they try to open Waypoint",
+              "then": "access is denied"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-09",
+        "title": "Role-based project visibility",
+        "asA": "principal",
+        "iWant": "to see every project while project managers see only their own",
+        "soThat": "project data access matches each person's role",
+        "acceptanceCriteria": [
+          {
+            "given": "a signed-in project manager",
+            "when": "they view the project list",
+            "then": "only projects they manage are shown"
+          },
+          {
+            "given": "a signed-in principal",
+            "when": "they view the project list",
+            "then": "all projects are shown"
+          },
+          {
+            "given": "a project manager",
+            "when": "they try to open another manager's project directly",
+            "then": "access is denied"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Tom listed role-based access as an IT non-negotiable.",
+        "requirementIds": [
+          "NFR-02"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "Role-based access, so PMs only see their own projects and principals see everything."
+        },
+        "blockedByQuestionIds": [
+          "Q-08"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Role-based project visibility",
+          "asA": "principal",
+          "iWant": "to see every project while project managers see only their own",
+          "soThat": "project data access matches each person's role",
+          "acceptanceCriteria": [
+            {
+              "given": "a signed-in project manager",
+              "when": "they view the project list",
+              "then": "only projects they manage are shown"
+            },
+            {
+              "given": "a signed-in principal",
+              "when": "they view the project list",
+              "then": "all projects are shown"
+            },
+            {
+              "given": "a project manager",
+              "when": "they try to open another manager's project directly",
+              "then": "access is denied"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-10",
+        "title": "Nightly budget and actuals import",
+        "asA": "project manager",
+        "iWant": "budget and actuals pulled automatically from the accounting system every night",
+        "soThat": "I see current numbers instead of a late month-end export buried in Excel",
+        "acceptanceCriteria": [
+          {
+            "given": "budget and actuals in the accounting system",
+            "when": "the nightly import runs",
+            "then": "Waypoint phase budgets and spent amounts reflect the accounting data as of that night"
+          },
+          {
+            "given": "the nightly import fails",
+            "when": "the project manager opens the dashboard",
+            "then": "the date of the last successful import is visible"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "The dashboard and alerts depend on this data, and late month-end exports are the root cause Dana described.",
+        "requirementIds": [
+          "NFR-04"
+        ],
+        "investConcerns": [
+          "not_testable"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S004",
+            "S027",
+            "S028"
+          ],
+          "quote": "So the information exists, it's just late and it's buried. … I'm assuming it has an API we can pull from nightly, but I haven't checked with the vendor yet."
+        },
+        "blockedByQuestionIds": [
+          "Q-05",
+          "Q-06",
+          "C-04"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S004",
+            "S027"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Nightly budget and actuals import",
+          "asA": "project manager",
+          "iWant": "budget and actuals pulled automatically from the accounting system every night",
+          "soThat": "I see current numbers instead of a late month-end export buried in Excel",
+          "acceptanceCriteria": [
+            {
+              "given": "budget and actuals in the accounting system",
+              "when": "the nightly import runs",
+              "then": "Waypoint phase budgets and spent amounts reflect the accounting data as of that night"
+            },
+            {
+              "given": "the nightly import fails",
+              "when": "the project manager opens the dashboard",
+              "then": "the date of the last successful import is visible"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-11",
+        "title": "Field crew time entry on phone",
+        "asA": "field inspector",
+        "iWant": "to enter my hours by project and phase on my phone at the end of the day",
+        "soThat": "field hours are current and admin no longer retypes paper timesheets",
+        "acceptanceCriteria": [
+          {
+            "given": "a field inspector or survey crew member",
+            "when": "they enter hours for a project and phase at the end of the day",
+            "then": "the hours are recorded without admin retyping them"
+          },
+          {
+            "given": "field hours entered that day",
+            "when": "the project manager views the project",
+            "then": "those hours are included in spent for the phase [timing depends on delivery channel TBD]"
+          }
+        ],
+        "priority": "wont",
+        "priorityRationale": "Tom explicitly placed mobile out of phase one; a mobile-friendly web option remains undecided.",
+        "requirementIds": [
+          "FR-04",
+          "NFR-05"
+        ],
+        "investConcerns": [
+          "not_testable"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S020",
+            "S021",
+            "S022",
+            "S023"
+          ],
+          "quote": "Mobile is not in phase one. … Even a mobile-friendly web page would help, it doesn't have to be an app. … Maybe. But I can't commit to that today."
+        },
+        "blockedByQuestionIds": [
+          "Q-06",
+          "Q-07",
+          "C-02"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021",
+            "S022",
+            "S023"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Field crew time entry on phone",
+          "asA": "field inspector",
+          "iWant": "to enter my hours by project and phase on my phone at the end of the day",
+          "soThat": "field hours are current and admin no longer retypes paper timesheets",
+          "acceptanceCriteria": [
+            {
+              "given": "a field inspector or survey crew member",
+              "when": "they enter hours for a project and phase at the end of the day",
+              "then": "the hours are recorded without admin retyping them"
+            },
+            {
+              "given": "field hours entered that day",
+              "when": "the project manager views the project",
+              "then": "those hours are included in spent for the phase [timing depends on delivery channel TBD]"
+            }
+          ],
+          "priority": "wont"
+        }
+      }
+    ],
+    "openQuestions": [
+      {
+        "id": "Q-01",
+        "question": "Should the budget alert threshold be configurable (per project, per PM or firm-wide), and who owns the decision on the default value?",
+        "askWho": "Dana Whitfield (operations), with Marcus Oyelaran representing PMs",
+        "whyItMatters": "The alert acceptance criteria cannot be written or tested without a threshold value and an owner who can set or change it.",
+        "relatedStoryIds": [
+          "US-03"
+        ],
+        "source": {
+          "segmentIds": [
+            "S015"
+          ],
+          "quote": "It sounds like the threshold might need to be configurable, but I'll confirm who decides the default."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S015"
+          ]
+        }
+      },
+      {
+        "id": "Q-02",
+        "question": "Is the alert based on the hours budget, the dollar budget or both? Should it be delivered by email, by in-app notification or both?",
+        "askWho": "Marcus Oyelaran and Dana Whitfield",
+        "whyItMatters": "Each phase has budgets in both hours and dollars, and the delivery channel was left as 'email or notification'. The alert trigger and delivery cannot be specified without these answers.",
+        "relatedStoryIds": [
+          "US-03"
+        ],
+        "source": {
+          "segmentIds": [
+            "S007",
+            "S012"
+          ],
+          "quote": "its own budget in hours and dollars … An email or a notification when a phase hits 75 percent of its budget."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S007",
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "Q-03",
+        "question": "What are the formal criteria for red, yellow and green project status, and how is the 'forecast to finish over budget' calculated?",
+        "askWho": "Dana Whitfield, with the partners who receive the monthly portfolio view",
+        "whyItMatters": "The portfolio view and its risk sorting depend entirely on status rules that have never been defined.",
+        "relatedStoryIds": [
+          "US-07"
+        ],
+        "source": {
+          "segmentIds": [
+            "S043"
+          ],
+          "quote": "Probably any phase over budget, or forecast to finish over budget. We've never formally defined it."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S043"
+          ]
+        }
+      },
+      {
+        "id": "Q-04",
+        "question": "How is a phase's percent complete determined? Is it entered manually by the PM, or derived from hours or dollars spent?",
+        "askWho": "Marcus Oyelaran and Priya Raman",
+        "whyItMatters": "The project screen shows percent complete next to budget versus spent. If percent complete is derived from spend, it adds no information. The answer also likely feeds the forecast used for red status.",
+        "relatedStoryIds": [
+          "US-01",
+          "US-07"
+        ],
+        "source": {
+          "segmentIds": [
+            "S010"
+          ],
+          "quote": "Budget versus spent for each phase, and the percent complete next to it."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S010"
+          ]
+        }
+      },
+      {
+        "id": "Q-05",
+        "question": "Which system is the source of truth for phase definitions and phase budgets? Are they imported from accounting nightly, or maintained in Waypoint through phase setup and change orders? If both, how are conflicts handled?",
+        "askWho": "Tom Kowalczyk (IT) and Dana Whitfield, with finance/accounting",
+        "whyItMatters": "Budgets are said to come from the accounting system, yet the draft also has PMs defining phases and change orders updating budgets in Waypoint. A nightly import could overwrite approved changes, or the two systems could diverge.",
+        "relatedStoryIds": [
+          "US-02",
+          "US-04",
+          "US-06",
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S027",
+            "S032"
+          ],
+          "quote": "From the accounting system. … when it's approved the phase budget updates automatically."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S027",
+            "S032"
+          ]
+        }
+      },
+      {
+        "id": "Q-06",
+        "question": "If field staff enter hours in Waypoint, do those hours need to flow back into the accounting system's timesheet module, and how do they show up as 'spent' if actuals come from the nightly accounting import?",
+        "askWho": "Tom Kowalczyk and Priya Raman",
+        "whyItMatters": "Office time is recorded in the accounting system, and actuals are pulled from it. Field hours entered elsewhere may never reach accounting, or may be double-counted.",
+        "relatedStoryIds": [
+          "US-11",
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S018"
+          ],
+          "quote": "Office staff use the timesheet module in the accounting system, by project and phase."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018"
+          ]
+        }
+      },
+      {
+        "id": "Q-07",
+        "question": "What is the device management policy for personal phones, and who will decide it and by when?",
+        "askWho": "Tom Kowalczyk (IT)",
+        "whyItMatters": "Any phone-based field time entry, whether an app or a mobile-friendly web page, is blocked until this policy is decided.",
+        "relatedStoryIds": [
+          "US-11"
+        ],
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "we haven't decided on device management for personal phones."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "Q-08",
+        "question": "What access do roles other than PMs and principals get? This includes the operations lead who presents the portfolio, finance, admin staff who type in timesheets, and field staff.",
+        "askWho": "Tom Kowalczyk and Dana Whitfield",
+        "whyItMatters": "Only two roles were defined. Yet the portfolio view is used by operations and time is entered by about 180 staff, so the access model is incomplete.",
+        "relatedStoryIds": [
+          "US-07",
+          "US-09"
+        ],
+        "source": {
+          "segmentIds": [
+            "S025",
+            "S041"
+          ],
+          "quote": "PMs only see their own projects and principals see everything. … I present that to the partners on the first Monday of each month."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025",
+            "S041"
+          ]
+        }
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "C-01",
+        "topic": "Budget alert threshold",
+        "statements": [
+          {
+            "speaker": "Marcus Oyelaran",
+            "segmentId": "S012",
+            "quote": "An email or a notification when a phase hits 75 percent of its budget.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Dana Whitfield",
+            "segmentId": "S013",
+            "quote": "I'd rather alert at 90 percent so it actually means something.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Marcus Oyelaran",
+            "segmentId": "S014",
+            "quote": "By 90 it's too late for a change order conversation.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Should the default alert threshold be 75 percent, 90 percent, or multiple configurable levels?",
+        "relatedStoryIds": [
+          "US-03"
+        ]
+      },
+      {
+        "id": "C-02",
+        "topic": "Mobile field time entry in phase one",
+        "statements": [
+          {
+            "speaker": "Priya Raman",
+            "segmentId": "S020",
+            "quote": "that's why I think Waypoint needs mobile time entry.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Tom Kowalczyk",
+            "segmentId": "S021",
+            "quote": "Mobile is not in phase one. We don't have budget for a native app",
+            "status": "verified"
+          },
+          {
+            "speaker": "Priya Raman",
+            "segmentId": "S022",
+            "quote": "Even a mobile-friendly web page would help, it doesn't have to be an app.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Tom Kowalczyk",
+            "segmentId": "S023",
+            "quote": "Maybe. But I can't commit to that today.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Will phase one include a mobile-friendly web page for field time entry, or will field time entry be deferred to a later phase?",
+        "relatedStoryIds": [
+          "US-11"
+        ]
+      },
+      {
+        "id": "C-03",
+        "topic": "Automatic budget update on change order approval versus principal approval",
+        "statements": [
+          {
+            "speaker": "Marcus Oyelaran",
+            "segmentId": "S032",
+            "quote": "when it's approved the phase budget updates automatically.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Dana Whitfield",
+            "segmentId": "S035",
+            "quote": "The PM proposes and the principal in charge approves.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "When a client approves a change order, does the phase budget update immediately, or does it first need internal approval by the principal in charge?",
+        "relatedStoryIds": [
+          "US-04",
+          "US-06"
+        ]
+      },
+      {
+        "id": "C-04",
+        "topic": "Intended re-baselining rule versus current finance practice",
+        "statements": [
+          {
+            "speaker": "Dana Whitfield",
+            "segmentId": "S035",
+            "quote": "That's how re-baselining should work.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Marcus Oyelaran",
+            "segmentId": "S036",
+            "quote": "Today finance just updates it whenever they get the signed contract amendment.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "What is finance's role going forward? Will finance stop updating budgets directly, and how are updates made in accounting prevented from bypassing principal approval through the nightly import?",
+        "relatedStoryIds": [
+          "US-06",
+          "US-10"
+        ]
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "A-01",
+        "assumption": "The accounting system exposes an API that Waypoint can pull budget and actuals from nightly.",
+        "riskIfWrong": "Without the API there is no automated data feed. The dashboard, alerts and portfolio view would have no current data, and PMs would be back to manual exports.",
+        "validateWith": "Tom Kowalczyk with the accounting system vendor",
+        "relatedStoryIds": [
+          "US-10",
+          "US-01",
+          "US-03",
+          "US-07"
+        ],
+        "source": {
+          "segmentIds": [
+            "S027"
+          ],
+          "quote": "I'm assuming it has an API we can pull from nightly, but I haven't checked with the vendor yet."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S027"
+          ]
+        }
+      },
+      {
+        "id": "A-02",
+        "assumption": "A nightly data refresh is current enough for every use, including early budget alerts and field hours.",
+        "riskIfWrong": "Alerts and field hours could still lag behind events, which would fail stated success criteria such as finding out about overruns from Waypoint first.",
+        "validateWith": "Marcus Oyelaran and Priya Raman",
+        "relatedStoryIds": [
+          "US-10",
+          "US-03",
+          "US-11"
+        ],
+        "source": {
+          "segmentIds": [
+            "S028"
+          ],
+          "quote": "Nightly is fine. Nobody needs real time for budgets."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S028"
+          ]
+        }
+      },
+      {
+        "id": "A-03",
+        "assumption": "The accounting system holds budgets and actuals per project phase, in both hours and dollars, in a structure that maps to the flexible per-project phases (for example, 60 and 90 percent submittals).",
+        "riskIfWrong": "The per-phase hours and dollars views and the custom phase splits could not be populated from imported data.",
+        "validateWith": "Tom Kowalczyk and the accounting/finance team",
+        "relatedStoryIds": [
+          "US-01",
+          "US-02",
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S018",
+            "S008"
+          ],
+          "quote": "by project and phase … some of my contracts split final design into 60 and 90 percent submittals."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018",
+            "S008"
+          ]
+        }
+      },
+      {
+        "id": "A-04",
+        "assumption": "Usage volumes are about 140 active projects, 35 daily dashboard users and 180 staff entering time.",
+        "riskIfWrong": "These are rough estimates. Performance targets (under three seconds), alert volume and sizing for time entry could be off.",
+        "validateWith": "Dana Whitfield, checked against HR and project records",
+        "relatedStoryIds": [
+          "US-01",
+          "US-07",
+          "US-11"
+        ],
+        "source": {
+          "segmentIds": [
+            "S039"
+          ],
+          "quote": "About 140 active projects at any time. Maybe 35 PMs and principals who'd use the dashboard daily, and around 180 staff entering time."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S039"
+          ]
+        }
+      },
+      {
+        "id": "A-05",
+        "assumption": "Every intended user, including field inspectors and survey crews, has a company Microsoft 365 account for single sign-on.",
+        "riskIfWrong": "Field staff without accounts could not sign in to enter time unless new licences or another login method are provided.",
+        "validateWith": "Tom Kowalczyk (IT)",
+        "relatedStoryIds": [
+          "US-08",
+          "US-11"
+        ],
+        "source": {
+          "segmentIds": [
+            "S025"
+          ],
+          "quote": "Single sign-on with our Microsoft 365 accounts, no separate passwords."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025"
+          ]
+        }
+      },
+      {
+        "id": "A-06",
+        "assumption": "Each project has a single assigned PM and a principal in charge recorded somewhere Waypoint can read.",
+        "riskIfWrong": "Role-based visibility, alert routing and re-baseline approvals would have nobody to route to if those assignments are not maintained in a system.",
+        "validateWith": "Dana Whitfield and Tom Kowalczyk",
+        "relatedStoryIds": [
+          "US-09",
+          "US-06",
+          "US-03"
+        ],
+        "source": {
+          "segmentIds": [
+            "S025",
+            "S035"
+          ],
+          "quote": "PMs only see their own projects … The PM proposes and the principal in charge approves."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S025",
+            "S035"
+          ]
+        }
+      }
+    ]
+  },
+  "deliveries": []
+}

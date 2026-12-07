@@ -1,0 +1,32 @@
+Waypoint – billing and finance follow-up (Zoom, Nov 24 2026)
+Participants: Alex Moreno, Renee Batista, Dana Whitfield
+
+[00:00:05] Alex Moreno: Thanks for joining, Renee. In the first session the PMs talked a lot about budgets and change orders, and I realized we hadn't heard from finance yet. I'd like to understand invoicing and who owns the numbers.
+[00:00:21] Renee Batista: Happy to. So most of our contracts are billed one of two ways. Lump sum by phase, where we bill percent complete each month, or time and materials, where we bill actual hours times the rate table.
+[00:00:38] Alex Moreno: For percent complete, where does the percent come from?
+[00:00:42] Renee Batista: The PM. Every month the PM has to tell us the percent complete for each phase by the 25th. Today they email it to my team, or they don't, and we chase them. Then we build the invoice in the accounting system.
+[00:01:01] Dana Whitfield: So that's another thing Waypoint could collect. If the PM is already looking at the phase dashboard, they could just enter percent complete there.
+[00:01:10] Renee Batista: That would be great, as long as it's locked after the 25th. Once we invoice, the percent can't change for that period.
+[00:01:19] Alex Moreno: Got it. Let's talk about budget changes. In the first session, the idea was that the PM proposes a re-baseline and the principal in charge approves it.
+[00:01:30] Renee Batista: No. Budget changes have to be approved by finance. The budget is tied to the contract value, and if the contract value changes we need the signed amendment before anything moves. A principal can't approve a fee change on their own.
+[00:01:47] Dana Whitfield: I think there are two things mixed up here. A change to the contract fee needs finance, sure. But moving hours between phases inside the same fee is a project management decision.
+[00:01:58] Renee Batista: Even that affects revenue recognition. I'd want visibility at minimum.
+[00:02:04] Dana Whitfield: Then maybe PMs can move budget between phases up to a limit, say ten thousand dollars, without finance approval, and anything above goes to finance.
+[00:02:14] Renee Batista: I'm not comfortable with a dollar limit yet. I'd need to talk to our auditors.
+[00:02:20] Alex Moreno: Okay. I'll write this up as an open decision: who approves budget transfers between phases, and whether there's a threshold. Renee, on the data side, how would Waypoint get actuals from the accounting system?
+[00:02:34] Renee Batista: The system doesn't have a usable API on our license tier. What we can do is a nightly CSV export to a shared folder. Job cost by project and phase, hours and dollars.
+[00:02:46] Alex Moreno: That's useful. Tom assumed there was an API, so that changes the integration approach.
+[00:02:52] Renee Batista: Yeah, I've had that conversation with the vendor. Upgrading the tier is expensive.
+[00:02:58] Alex Moreno: Who should see financial data in Waypoint?
+[00:03:02] Renee Batista: Dollars and billing only for the PM of that project, the principal, and finance. Engineers can see hours against the budget, but not rates or dollar amounts. Rates are confidential.
+[00:03:15] Dana Whitfield: Agreed on rates.
+[00:03:17] Alex Moreno: What about time and materials projects? Anything different there?
+[00:03:22] Renee Batista: For T&M, the PM needs to review the hours before we invoice. Right now they get a draft invoice PDF and mark it up. If Waypoint could show the unbilled hours by person and let them flag anything that shouldn't be billed, with a reason, that would save a lot of back and forth.
+[00:03:41] Alex Moreno: And reporting for finance?
+[00:03:44] Renee Batista: Work in progress, so unbilled revenue by project, and an aging view of what's been invoiced but not paid. And everything has to export to Excel. My team lives in Excel.
+[00:03:56] Dana Whitfield: The partners want the aging view too, at least the top ten.
+[00:04:01] Alex Moreno: Last question. Any deadlines that matter?
+[00:04:05] Renee Batista: Our fiscal year starts July 1. If budget tracking goes live mid-year it's messy, so I'd love it live before July.
+[00:04:14] Dana Whitfield: I'd been thinking a pilot with three PMs in March.
+[00:04:18] Renee Batista: A pilot is fine, as long as the official numbers stay in accounting until the full go-live.
+[00:04:24] Alex Moreno: Makes sense. I'll send the summary and add these to the open questions. Thanks both.

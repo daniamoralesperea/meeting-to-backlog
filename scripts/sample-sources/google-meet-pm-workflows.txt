@@ -1,0 +1,63 @@
+Waypoint discovery – PM workflows - 2026/11/17 09:00 MST - Transcript
+Attendees
+Alex Moreno, Dana Whitfield, Marcus Oyelaran, Priya Raman, Tom Kowalczyk
+Transcript
+This editable transcript was computer generated and might contain errors. People can also change the text after it was created.
+00:00:00
+
+Alex Moreno: Okay, I think everyone's here. Thanks for making time. Quick context: this is the first discovery session for Waypoint, the internal project tracker. Today I want to understand how project managers track budget, hours and scope today, and where it hurts. I'll send a summary afterwards with open questions.
+Dana Whitfield: Great. And just to frame it from the operations side, the reason we're doing this is simple. We found out about the Cedar Creek overrun three months after it happened. By the time anyone saw it, the design phase was already at 130 percent of budget.
+Alex Moreno: How did you find out?
+Dana Whitfield: Accounting runs a job cost report at month end. Somebody exports it to Excel, the PM looks at it when they have time, which is never. So the information exists, it's just late and it's buried.
+Marcus Oyelaran: Yeah, that's my life. I have eleven active projects in transportation. Every month I get the export, I copy the numbers into my own spreadsheet, and then I compare against the fee for each phase. It takes me most of a Friday.
+Alex Moreno: When you say phase, what does that look like?
+Marcus Oyelaran: Standard for us is study, preliminary design, final design, bidding, and construction administration. Each phase has its own fee and its own budget in hours and dollars.
+Priya Raman: Same in water resources, although some of my contracts split final design into 60 and 90 percent submittals. So the phase list needs to be flexible per project.
+Alex Moreno: Got it. So what would you want to see instead of the spreadsheet?
+Marcus Oyelaran: Honestly, one screen per project. Budget versus spent for each phase, and the percent complete next to it. And I want it to warn me before I'm in trouble, not after.
+Alex Moreno: Warn you how, and when?
+Marcus Oyelaran: An email or a notification when a phase hits 75 percent of its budget. That gives me time to talk to the client about a change order.
+00:05:00
+
+Dana Whitfield: I'd push back a little on 75. If we alert at 75 percent on 140 projects, people will start ignoring it. I'd rather alert at 90 percent so it actually means something. We already have alarm fatigue with the safety system.
+Marcus Oyelaran: By 90 it's too late for a change order conversation. The client needs lead time.
+Alex Moreno: Okay, I'll capture that as an open point. It sounds like the threshold might need to be configurable, but I'll confirm who decides the default.
+Dana Whitfield: Fair.
+Alex Moreno: Let's talk about hours. How do people record time today?
+Priya Raman: Office staff use the timesheet module in the accounting system, by project and phase. Field staff, the inspectors and survey crews, fill in paper timesheets and the admin team types them in on Monday. So hours from the field are always at least a week behind.
+Dana Whitfield: And timesheets are due every Friday by 5 pm. That's the policy. The problem is enforcement.
+Priya Raman: Right, and that's why I think Waypoint needs mobile time entry. If the crews could enter hours on their phones at the end of the day, the data would be current and admin wouldn't retype anything.
+Tom Kowalczyk: I have to be the bad guy here. Mobile is not in phase one. We don't have budget for a native app, and we haven't decided on device management for personal phones. Phase one is desktop web only.
+Priya Raman: Even a mobile-friendly web page would help, it doesn't have to be an app.
+Tom Kowalczyk: Maybe. But I can't commit to that today.
+Alex Moreno: Understood. I'll note that field time entry is a need, and that the delivery channel is undecided. Tom, from the IT side, what are the non-negotiables?
+00:10:00
+
+Tom Kowalczyk: Three things. Single sign-on with our Microsoft 365 accounts, no separate passwords. Role-based access, so PMs only see their own projects and principals see everything. And it has to be fast. The current accounting portal takes ten seconds to open a report. I want the dashboard to load in under three seconds.
+Alex Moreno: For the data, where would Waypoint get budget and actuals from?
+Tom Kowalczyk: From the accounting system. I'm assuming it has an API we can pull from nightly, but I haven't checked with the vendor yet.
+Dana Whitfield: Nightly is fine. Nobody needs real time for budgets.
+Alex Moreno: Okay. Change orders. How are those tracked?
+Marcus Oyelaran: Badly. I have a Word template, I email it to the client, and then I wait. Half the time I don't know if the client approved it, and accounting doesn't know the fee changed until the invoice is wrong.
+Alex Moreno: What would good look like?
+Marcus Oyelaran: Log the change order in Waypoint with the amount and the phase it affects, track the status, draft, sent, approved or rejected, and when it's approved the phase budget updates automatically.
+Priya Raman: And keep the client's approval email or the signed PDF attached to it. Auditors ask for that.
+Alex Moreno: Who can approve that budget change internally?
+Dana Whitfield: The PM proposes and the principal in charge approves. That's how re-baselining should work.
+Marcus Oyelaran: That's not how it works today, though. Today finance just updates it whenever they get the signed contract amendment.
+Dana Whitfield: Which is exactly the problem we're fixing.
+00:15:00
+
+Alex Moreno: Let me check scale. Roughly how many active projects and users are we talking about?
+Dana Whitfield: About 140 active projects at any time. Maybe 35 PMs and principals who'd use the dashboard daily, and around 180 staff entering time.
+Alex Moreno: And reporting, anything leadership needs?
+Dana Whitfield: A monthly portfolio view. All projects, red, yellow, green, sorted by risk. I present that to the partners on the first Monday of each month. Right now that slide takes me a full day to build.
+Alex Moreno: What makes a project red?
+Dana Whitfield: Good question. Probably any phase over budget, or forecast to finish over budget. We've never formally defined it.
+Alex Moreno: I'll add that to the open questions. Last one from me: what would make you say Waypoint failed?
+Marcus Oyelaran: If I still need my spreadsheet.
+Priya Raman: If field hours are still a week late.
+Tom Kowalczyk: If it's another system with its own password.
+Dana Whitfield: If I find out about the next overrun from accounting instead of from Waypoint.
+Alex Moreno: That's really helpful. I'll send the summary, the draft user stories and the open questions by Thursday. Thanks everyone.
+Transcription ended after 00:18:42

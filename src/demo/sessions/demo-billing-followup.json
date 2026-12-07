@@ -1,0 +1,1592 @@
+{
+  "id": "demo-billing-followup",
+  "createdAt": "2026-12-07T01:51:49.831Z",
+  "updatedAt": "2026-12-07T01:54:10.637Z",
+  "isSample": true,
+  "transcript": {
+    "title": "Waypoint – billing and finance follow-up (Zoom, Nov 24 2026)",
+    "sourceName": "zoom-billing-followup.txt",
+    "format": "timestamped-lines",
+    "attendees": [
+      "Alex Moreno",
+      "Renee Batista",
+      "Dana Whitfield"
+    ],
+    "segments": [
+      {
+        "id": "S001",
+        "speaker": "Alex Moreno",
+        "startSec": 5,
+        "text": "Thanks for joining, Renee. In the first session the PMs talked a lot about budgets and change orders, and I realized we hadn't heard from finance yet. I'd like to understand invoicing and who owns the numbers."
+      },
+      {
+        "id": "S002",
+        "speaker": "Renee Batista",
+        "startSec": 21,
+        "text": "Happy to. So most of our contracts are billed one of two ways. Lump sum by phase, where we bill percent complete each month, or time and materials, where we bill actual hours times the rate table."
+      },
+      {
+        "id": "S003",
+        "speaker": "Alex Moreno",
+        "startSec": 38,
+        "text": "For percent complete, where does the percent come from?"
+      },
+      {
+        "id": "S004",
+        "speaker": "Renee Batista",
+        "startSec": 42,
+        "text": "The PM. Every month the PM has to tell us the percent complete for each phase by the 25th. Today they email it to my team, or they don't, and we chase them. Then we build the invoice in the accounting system."
+      },
+      {
+        "id": "S005",
+        "speaker": "Dana Whitfield",
+        "startSec": 61,
+        "text": "So that's another thing Waypoint could collect. If the PM is already looking at the phase dashboard, they could just enter percent complete there."
+      },
+      {
+        "id": "S006",
+        "speaker": "Renee Batista",
+        "startSec": 70,
+        "text": "That would be great, as long as it's locked after the 25th. Once we invoice, the percent can't change for that period."
+      },
+      {
+        "id": "S007",
+        "speaker": "Alex Moreno",
+        "startSec": 79,
+        "text": "Got it. Let's talk about budget changes. In the first session, the idea was that the PM proposes a re-baseline and the principal in charge approves it."
+      },
+      {
+        "id": "S008",
+        "speaker": "Renee Batista",
+        "startSec": 90,
+        "text": "No. Budget changes have to be approved by finance. The budget is tied to the contract value, and if the contract value changes we need the signed amendment before anything moves. A principal can't approve a fee change on their own."
+      },
+      {
+        "id": "S009",
+        "speaker": "Dana Whitfield",
+        "startSec": 107,
+        "text": "I think there are two things mixed up here. A change to the contract fee needs finance, sure. But moving hours between phases inside the same fee is a project management decision."
+      },
+      {
+        "id": "S010",
+        "speaker": "Renee Batista",
+        "startSec": 118,
+        "text": "Even that affects revenue recognition. I'd want visibility at minimum."
+      },
+      {
+        "id": "S011",
+        "speaker": "Dana Whitfield",
+        "startSec": 124,
+        "text": "Then maybe PMs can move budget between phases up to a limit, say ten thousand dollars, without finance approval, and anything above goes to finance."
+      },
+      {
+        "id": "S012",
+        "speaker": "Renee Batista",
+        "startSec": 134,
+        "text": "I'm not comfortable with a dollar limit yet. I'd need to talk to our auditors."
+      },
+      {
+        "id": "S013",
+        "speaker": "Alex Moreno",
+        "startSec": 140,
+        "text": "Okay. I'll write this up as an open decision: who approves budget transfers between phases, and whether there's a threshold. Renee, on the data side, how would Waypoint get actuals from the accounting system?"
+      },
+      {
+        "id": "S014",
+        "speaker": "Renee Batista",
+        "startSec": 154,
+        "text": "The system doesn't have a usable API on our license tier. What we can do is a nightly CSV export to a shared folder. Job cost by project and phase, hours and dollars."
+      },
+      {
+        "id": "S015",
+        "speaker": "Alex Moreno",
+        "startSec": 166,
+        "text": "That's useful. Tom assumed there was an API, so that changes the integration approach."
+      },
+      {
+        "id": "S016",
+        "speaker": "Renee Batista",
+        "startSec": 172,
+        "text": "Yeah, I've had that conversation with the vendor. Upgrading the tier is expensive."
+      },
+      {
+        "id": "S017",
+        "speaker": "Alex Moreno",
+        "startSec": 178,
+        "text": "Who should see financial data in Waypoint?"
+      },
+      {
+        "id": "S018",
+        "speaker": "Renee Batista",
+        "startSec": 182,
+        "text": "Dollars and billing only for the PM of that project, the principal, and finance. Engineers can see hours against the budget, but not rates or dollar amounts. Rates are confidential."
+      },
+      {
+        "id": "S019",
+        "speaker": "Dana Whitfield",
+        "startSec": 195,
+        "text": "Agreed on rates."
+      },
+      {
+        "id": "S020",
+        "speaker": "Alex Moreno",
+        "startSec": 197,
+        "text": "What about time and materials projects? Anything different there?"
+      },
+      {
+        "id": "S021",
+        "speaker": "Renee Batista",
+        "startSec": 202,
+        "text": "For T&M, the PM needs to review the hours before we invoice. Right now they get a draft invoice PDF and mark it up. If Waypoint could show the unbilled hours by person and let them flag anything that shouldn't be billed, with a reason, that would save a lot of back and forth."
+      },
+      {
+        "id": "S022",
+        "speaker": "Alex Moreno",
+        "startSec": 221,
+        "text": "And reporting for finance?"
+      },
+      {
+        "id": "S023",
+        "speaker": "Renee Batista",
+        "startSec": 224,
+        "text": "Work in progress, so unbilled revenue by project, and an aging view of what's been invoiced but not paid. And everything has to export to Excel. My team lives in Excel."
+      },
+      {
+        "id": "S024",
+        "speaker": "Dana Whitfield",
+        "startSec": 236,
+        "text": "The partners want the aging view too, at least the top ten."
+      },
+      {
+        "id": "S025",
+        "speaker": "Alex Moreno",
+        "startSec": 241,
+        "text": "Last question. Any deadlines that matter?"
+      },
+      {
+        "id": "S026",
+        "speaker": "Renee Batista",
+        "startSec": 245,
+        "text": "Our fiscal year starts July 1. If budget tracking goes live mid-year it's messy, so I'd love it live before July."
+      },
+      {
+        "id": "S027",
+        "speaker": "Dana Whitfield",
+        "startSec": 254,
+        "text": "I'd been thinking a pilot with three PMs in March."
+      },
+      {
+        "id": "S028",
+        "speaker": "Renee Batista",
+        "startSec": 258,
+        "text": "A pilot is fine, as long as the official numbers stay in accounting until the full go-live."
+      },
+      {
+        "id": "S029",
+        "speaker": "Alex Moreno",
+        "startSec": 264,
+        "text": "Makes sense. I'll send the summary and add these to the open questions. Thanks both."
+      }
+    ],
+    "durationSec": 264,
+    "wordCount": 634
+  },
+  "run": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "startedAt": "2026-12-07T01:51:56.835Z",
+    "completedAt": "2026-12-07T01:54:10.631Z",
+    "durationMs": 133796,
+    "inputTokens": 11985,
+    "outputTokens": 15862,
+    "estimatedCostUsd": 0.36517999999999995,
+    "servedByFallback": false
+  },
+  "extraction": {
+    "meetingTitle": "Waypoint billing and finance follow-up",
+    "meetingSummary": "Follow-up session to hear finance's needs for Waypoint: how invoicing works, who owns budget numbers, how to get actuals and who may see financial data. Main needs are monthly percent-complete entry with a lock after the 25th, finance approval of fee changes, nightly CSV actuals import, restricted access to dollars and rates, T&M hours review, and WIP and aging reports that export to Excel. Still open: who approves budget transfers between phases and whether a dollar threshold applies; the pilot timing versus a go-live before July 1.",
+    "requirements": [
+      {
+        "id": "FR-01",
+        "type": "functional",
+        "area": "Billing – percent complete",
+        "statement": "The system shall let the PM of a lump-sum project enter the percent complete for each phase every month, due by the 25th.",
+        "source": {
+          "segmentIds": [
+            "S004",
+            "S005"
+          ],
+          "quote": "Every month the PM has to tell us the percent complete for each phase by the 25th. … they could just enter percent complete there."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S004",
+            "S005"
+          ]
+        }
+      },
+      {
+        "id": "FR-02",
+        "type": "functional",
+        "area": "Billing – percent complete",
+        "statement": "The system shall lock the percent complete for a billing period after the 25th so that it cannot be changed for that period.",
+        "source": {
+          "segmentIds": [
+            "S006"
+          ],
+          "quote": "as long as it's locked after the 25th. Once we invoice, the percent can't change for that period."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S006"
+          ]
+        }
+      },
+      {
+        "id": "FR-03",
+        "type": "functional",
+        "area": "Budget changes",
+        "statement": "The system shall require finance approval and a signed contract amendment before any change to a project's contract fee budget takes effect.",
+        "source": {
+          "segmentIds": [
+            "S008"
+          ],
+          "quote": "Budget changes have to be approved by finance. … if the contract value changes we need the signed amendment before anything moves."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S008"
+          ]
+        }
+      },
+      {
+        "id": "FR-04",
+        "type": "functional",
+        "area": "Budget changes",
+        "statement": "The system shall route budget transfers between phases within the same fee for approval according to a rule whose approver and dollar threshold are [TBD: open decision, stakeholders disagree].",
+        "source": {
+          "segmentIds": [
+            "S009",
+            "S011",
+            "S012",
+            "S013"
+          ],
+          "quote": "PMs can move budget between phases up to a limit, say ten thousand dollars, without finance approval … I'm not comfortable with a dollar limit yet."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S011",
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "FR-05",
+        "type": "functional",
+        "area": "Budget changes",
+        "statement": "The system shall give finance visibility of every budget transfer between phases.",
+        "source": {
+          "segmentIds": [
+            "S010"
+          ],
+          "quote": "Even that affects revenue recognition. I'd want visibility at minimum."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S010"
+          ]
+        }
+      },
+      {
+        "id": "FR-06",
+        "type": "functional",
+        "area": "T&M billing review",
+        "statement": "The system shall show the PM of a time-and-materials project the unbilled hours by person before invoicing.",
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "For T&M, the PM needs to review the hours before we invoice. … If Waypoint could show the unbilled hours by person"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "FR-07",
+        "type": "functional",
+        "area": "T&M billing review",
+        "statement": "The system shall let the PM flag unbilled hours that should not be billed and require a reason for each flag.",
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "let them flag anything that shouldn't be billed, with a reason"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "FR-08",
+        "type": "functional",
+        "area": "Finance reporting",
+        "statement": "The system shall provide a work-in-progress report showing unbilled revenue by project.",
+        "source": {
+          "segmentIds": [
+            "S023"
+          ],
+          "quote": "Work in progress, so unbilled revenue by project"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S023"
+          ]
+        }
+      },
+      {
+        "id": "FR-09",
+        "type": "functional",
+        "area": "Finance reporting",
+        "statement": "The system shall provide an aging view of amounts invoiced but not paid.",
+        "source": {
+          "segmentIds": [
+            "S023"
+          ],
+          "quote": "an aging view of what's been invoiced but not paid"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S023"
+          ]
+        }
+      },
+      {
+        "id": "FR-10",
+        "type": "functional",
+        "area": "Finance reporting",
+        "statement": "The system shall provide partners with an aging view showing at least the top ten items [ranking basis TBD].",
+        "source": {
+          "segmentIds": [
+            "S024"
+          ],
+          "quote": "The partners want the aging view too, at least the top ten."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S024"
+          ]
+        }
+      },
+      {
+        "id": "NFR-01",
+        "type": "non_functional",
+        "area": "Integration",
+        "statement": "The system shall import actuals from the accounting system's nightly CSV export in a shared folder, covering job cost by project and phase in hours and dollars.",
+        "source": {
+          "segmentIds": [
+            "S014"
+          ],
+          "quote": "What we can do is a nightly CSV export to a shared folder. Job cost by project and phase, hours and dollars."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S014"
+          ]
+        }
+      },
+      {
+        "id": "NFR-02",
+        "type": "non_functional",
+        "area": "Security",
+        "statement": "The system shall restrict dollar and billing data for a project to that project's PM, the principal, and finance.",
+        "source": {
+          "segmentIds": [
+            "S018"
+          ],
+          "quote": "Dollars and billing only for the PM of that project, the principal, and finance."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018"
+          ]
+        }
+      },
+      {
+        "id": "NFR-03",
+        "type": "non_functional",
+        "area": "Security",
+        "statement": "The system shall let engineers see hours against budget but never rates or dollar amounts.",
+        "source": {
+          "segmentIds": [
+            "S018",
+            "S019"
+          ],
+          "quote": "Engineers can see hours against the budget, but not rates or dollar amounts. Rates are confidential."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018"
+          ]
+        }
+      },
+      {
+        "id": "NFR-04",
+        "type": "non_functional",
+        "area": "Integration",
+        "statement": "The system shall export every finance report to Excel.",
+        "source": {
+          "segmentIds": [
+            "S023"
+          ],
+          "quote": "And everything has to export to Excel. My team lives in Excel."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S023"
+          ]
+        }
+      },
+      {
+        "id": "NFR-05",
+        "type": "non_functional",
+        "area": "Compliance",
+        "statement": "The system shall not be the source of official financial numbers during the pilot; the accounting system remains the system of record until full go-live.",
+        "source": {
+          "segmentIds": [
+            "S028"
+          ],
+          "quote": "A pilot is fine, as long as the official numbers stay in accounting until the full go-live."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S028"
+          ]
+        }
+      },
+      {
+        "id": "NFR-06",
+        "type": "non_functional",
+        "area": "Schedule",
+        "statement": "The system shall have budget tracking live before July 1, the start of the fiscal year.",
+        "source": {
+          "segmentIds": [
+            "S026"
+          ],
+          "quote": "Our fiscal year starts July 1. If budget tracking goes live mid-year it's messy, so I'd love it live before July."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S026"
+          ]
+        }
+      }
+    ],
+    "stories": [
+      {
+        "id": "US-01",
+        "title": "Enter monthly percent complete per phase",
+        "asA": "project manager",
+        "iWant": "to enter the percent complete for each phase of my lump-sum project in Waypoint each month",
+        "soThat": "finance gets the numbers by the 25th without chasing me by email",
+        "acceptanceCriteria": [
+          {
+            "given": "a lump-sum project with phases and an open billing period",
+            "when": "the PM opens the phase dashboard",
+            "then": "they can enter a percent complete for each phase"
+          },
+          {
+            "given": "the PM has entered percent complete for all phases",
+            "when": "they save",
+            "then": "the values are stored for the current billing period and visible to finance"
+          },
+          {
+            "given": "a phase has no percent complete entered for the current period",
+            "when": "finance views the period's submissions",
+            "then": "the missing phase is shown as not submitted"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Chasing PMs for percent complete each month is the core billing pain finance described.",
+        "requirementIds": [
+          "FR-01"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S004",
+            "S005"
+          ],
+          "quote": "Today they email it to my team, or they don't, and we chase them. … they could just enter percent complete there."
+        },
+        "blockedByQuestionIds": [
+          "Q-08",
+          "C-03"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S004",
+            "S005"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Enter monthly percent complete per phase",
+          "asA": "project manager",
+          "iWant": "to enter the percent complete for each phase of my lump-sum project in Waypoint each month",
+          "soThat": "finance gets the numbers by the 25th without chasing me by email",
+          "acceptanceCriteria": [
+            {
+              "given": "a lump-sum project with phases and an open billing period",
+              "when": "the PM opens the phase dashboard",
+              "then": "they can enter a percent complete for each phase"
+            },
+            {
+              "given": "the PM has entered percent complete for all phases",
+              "when": "they save",
+              "then": "the values are stored for the current billing period and visible to finance"
+            },
+            {
+              "given": "a phase has no percent complete entered for the current period",
+              "when": "finance views the period's submissions",
+              "then": "the missing phase is shown as not submitted"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-02",
+        "title": "Lock percent complete after the 25th",
+        "asA": "finance team member",
+        "iWant": "percent complete to be locked after the 25th of each month",
+        "soThat": "the percent cannot change for a period once we have invoiced it",
+        "acceptanceCriteria": [
+          {
+            "given": "a billing period whose 25th has passed",
+            "when": "a PM tries to edit percent complete for that period",
+            "then": "the edit is blocked and the field is shown as locked"
+          },
+          {
+            "given": "a billing period before the 25th",
+            "when": "a PM edits percent complete",
+            "then": "the change is saved"
+          },
+          {
+            "given": "a locked period",
+            "when": "finance views the percent complete",
+            "then": "they see the values exactly as they were at lock time"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Renee made the lock a stated condition for accepting PM entry in Waypoint.",
+        "requirementIds": [
+          "FR-02"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S006"
+          ],
+          "quote": "as long as it's locked after the 25th. Once we invoice, the percent can't change for that period."
+        },
+        "blockedByQuestionIds": [
+          "Q-02",
+          "C-03"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S006"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Lock percent complete after the 25th",
+          "asA": "finance team member",
+          "iWant": "percent complete to be locked after the 25th of each month",
+          "soThat": "the percent cannot change for a period once we have invoiced it",
+          "acceptanceCriteria": [
+            {
+              "given": "a billing period whose 25th has passed",
+              "when": "a PM tries to edit percent complete for that period",
+              "then": "the edit is blocked and the field is shown as locked"
+            },
+            {
+              "given": "a billing period before the 25th",
+              "when": "a PM edits percent complete",
+              "then": "the change is saved"
+            },
+            {
+              "given": "a locked period",
+              "when": "finance views the percent complete",
+              "then": "they see the values exactly as they were at lock time"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-03",
+        "title": "Finance approval of contract fee changes",
+        "asA": "finance team member",
+        "iWant": "any change to a project's contract fee budget to require my approval and a signed amendment",
+        "soThat": "the budget stays tied to the contract value and a principal cannot change a fee alone",
+        "acceptanceCriteria": [
+          {
+            "given": "a proposed change to a project's contract fee",
+            "when": "it is submitted",
+            "then": "it is routed to finance for approval and the budget does not change yet"
+          },
+          {
+            "given": "a pending fee change with no signed amendment attached",
+            "when": "finance tries to approve it",
+            "then": "approval is blocked until a signed amendment is attached"
+          },
+          {
+            "given": "a principal reviews a pending fee change",
+            "when": "they try to approve it",
+            "then": "the system does not allow a principal to approve it alone"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Finance stated this as a non-negotiable control: a principal can't approve a fee change on their own.",
+        "requirementIds": [
+          "FR-03"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S008"
+          ],
+          "quote": "Budget changes have to be approved by finance. … A principal can't approve a fee change on their own."
+        },
+        "blockedByQuestionIds": [
+          "C-01"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S008"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Finance approval of contract fee changes",
+          "asA": "finance team member",
+          "iWant": "any change to a project's contract fee budget to require my approval and a signed amendment",
+          "soThat": "the budget stays tied to the contract value and a principal cannot change a fee alone",
+          "acceptanceCriteria": [
+            {
+              "given": "a proposed change to a project's contract fee",
+              "when": "it is submitted",
+              "then": "it is routed to finance for approval and the budget does not change yet"
+            },
+            {
+              "given": "a pending fee change with no signed amendment attached",
+              "when": "finance tries to approve it",
+              "then": "approval is blocked until a signed amendment is attached"
+            },
+            {
+              "given": "a principal reviews a pending fee change",
+              "when": "they try to approve it",
+              "then": "the system does not allow a principal to approve it alone"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-04",
+        "title": "Transfer budget between phases",
+        "asA": "project manager",
+        "iWant": "to move budget between phases within the same fee",
+        "soThat": "I can manage the project's hours as a project management decision while finance keeps visibility for revenue recognition",
+        "acceptanceCriteria": [
+          {
+            "given": "a project with budget in several phases",
+            "when": "the PM requests a transfer between phases within the same fee",
+            "then": "the transfer is routed for approval to [approver TBD: stakeholders disagree]"
+          },
+          {
+            "given": "a transfer request",
+            "when": "its amount is compared to the approval threshold",
+            "then": "it follows the rule for [threshold TBD: stakeholders disagree, finance to consult auditors]"
+          },
+          {
+            "given": "any transfer between phases",
+            "when": "it is submitted or applied",
+            "then": "finance can see it"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "PMs need this, but the approval rule is an open decision pending finance's talk with auditors.",
+        "requirementIds": [
+          "FR-04",
+          "FR-05"
+        ],
+        "investConcerns": [
+          "not_testable"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S009",
+            "S010",
+            "S011",
+            "S012"
+          ],
+          "quote": "moving hours between phases inside the same fee is a project management decision. … I'd want visibility at minimum. … I'm not comfortable with a dollar limit yet."
+        },
+        "blockedByQuestionIds": [
+          "Q-01",
+          "Q-04",
+          "C-01",
+          "C-02"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S009",
+            "S010",
+            "S012"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Transfer budget between phases",
+          "asA": "project manager",
+          "iWant": "to move budget between phases within the same fee",
+          "soThat": "I can manage the project's hours as a project management decision while finance keeps visibility for revenue recognition",
+          "acceptanceCriteria": [
+            {
+              "given": "a project with budget in several phases",
+              "when": "the PM requests a transfer between phases within the same fee",
+              "then": "the transfer is routed for approval to [approver TBD: stakeholders disagree]"
+            },
+            {
+              "given": "a transfer request",
+              "when": "its amount is compared to the approval threshold",
+              "then": "it follows the rule for [threshold TBD: stakeholders disagree, finance to consult auditors]"
+            },
+            {
+              "given": "any transfer between phases",
+              "when": "it is submitted or applied",
+              "then": "finance can see it"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-05",
+        "title": "Import nightly actuals from CSV",
+        "asA": "finance team member",
+        "iWant": "Waypoint to load job cost actuals from the accounting system's nightly CSV export",
+        "soThat": "Waypoint shows actuals without the API our license tier lacks",
+        "acceptanceCriteria": [
+          {
+            "given": "a nightly CSV export in the shared folder",
+            "when": "the import runs",
+            "then": "job cost by project and phase, in hours and dollars, is loaded into Waypoint"
+          },
+          {
+            "given": "no new export file is present",
+            "when": "the import runs",
+            "then": "the import is reported as failed or skipped and existing actuals are kept"
+          },
+          {
+            "given": "a completed import",
+            "when": "a PM views a phase",
+            "then": "actual hours and dollars match the CSV for that project and phase"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Budget tracking needs actuals, and the CSV export is the only available source since there is no usable API.",
+        "requirementIds": [
+          "NFR-01"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S014"
+          ],
+          "quote": "The system doesn't have a usable API on our license tier. What we can do is a nightly CSV export to a shared folder."
+        },
+        "blockedByQuestionIds": [],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S014"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Import nightly actuals from CSV",
+          "asA": "finance team member",
+          "iWant": "Waypoint to load job cost actuals from the accounting system's nightly CSV export",
+          "soThat": "Waypoint shows actuals without the API our license tier lacks",
+          "acceptanceCriteria": [
+            {
+              "given": "a nightly CSV export in the shared folder",
+              "when": "the import runs",
+              "then": "job cost by project and phase, in hours and dollars, is loaded into Waypoint"
+            },
+            {
+              "given": "no new export file is present",
+              "when": "the import runs",
+              "then": "the import is reported as failed or skipped and existing actuals are kept"
+            },
+            {
+              "given": "a completed import",
+              "when": "a PM views a phase",
+              "then": "actual hours and dollars match the CSV for that project and phase"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-06",
+        "title": "Restrict dollars and rates by role",
+        "asA": "finance team member",
+        "iWant": "dollar and billing data limited to the project's PM, the principal and finance, with engineers seeing only hours against budget",
+        "soThat": "rates stay confidential",
+        "acceptanceCriteria": [
+          {
+            "given": "an engineer on a project",
+            "when": "they view the project budget",
+            "then": "they see hours against budget but no rates or dollar amounts"
+          },
+          {
+            "given": "a PM who is not the PM of a project",
+            "when": "they try to view that project's dollar or billing data",
+            "then": "access is denied"
+          },
+          {
+            "given": "the project's PM, the principal or a finance user",
+            "when": "they view the project",
+            "then": "they can see dollar and billing data"
+          }
+        ],
+        "priority": "must",
+        "priorityRationale": "Rates are confidential and both stakeholders agreed on the restriction.",
+        "requirementIds": [
+          "NFR-02",
+          "NFR-03"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S018",
+            "S019"
+          ],
+          "quote": "Dollars and billing only for the PM of that project, the principal, and finance. … Rates are confidential."
+        },
+        "blockedByQuestionIds": [
+          "Q-05"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Restrict dollars and rates by role",
+          "asA": "finance team member",
+          "iWant": "dollar and billing data limited to the project's PM, the principal and finance, with engineers seeing only hours against budget",
+          "soThat": "rates stay confidential",
+          "acceptanceCriteria": [
+            {
+              "given": "an engineer on a project",
+              "when": "they view the project budget",
+              "then": "they see hours against budget but no rates or dollar amounts"
+            },
+            {
+              "given": "a PM who is not the PM of a project",
+              "when": "they try to view that project's dollar or billing data",
+              "then": "access is denied"
+            },
+            {
+              "given": "the project's PM, the principal or a finance user",
+              "when": "they view the project",
+              "then": "they can see dollar and billing data"
+            }
+          ],
+          "priority": "must"
+        }
+      },
+      {
+        "id": "US-07",
+        "title": "Review and flag unbilled T&M hours",
+        "asA": "project manager",
+        "iWant": "to see unbilled hours by person on my T&M project and flag hours that shouldn't be billed, with a reason",
+        "soThat": "we avoid the back and forth of marking up draft invoice PDFs",
+        "acceptanceCriteria": [
+          {
+            "given": "a time-and-materials project with unbilled hours",
+            "when": "the PM opens the billing review",
+            "then": "unbilled hours are listed by person"
+          },
+          {
+            "given": "an unbilled hours entry",
+            "when": "the PM flags it as not billable without a reason",
+            "then": "the flag is rejected until a reason is entered"
+          },
+          {
+            "given": "flagged hours with reasons",
+            "when": "finance prepares the invoice",
+            "then": "finance sees which hours were flagged and why"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "Finance said it would save a lot of back and forth, but did not call it a blocker.",
+        "requirementIds": [
+          "FR-06",
+          "FR-07"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "If Waypoint could show the unbilled hours by person and let them flag anything that shouldn't be billed, with a reason, that would save a lot of back and forth."
+        },
+        "blockedByQuestionIds": [
+          "Q-06",
+          "Q-07"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Review and flag unbilled T&M hours",
+          "asA": "project manager",
+          "iWant": "to see unbilled hours by person on my T&M project and flag hours that shouldn't be billed, with a reason",
+          "soThat": "we avoid the back and forth of marking up draft invoice PDFs",
+          "acceptanceCriteria": [
+            {
+              "given": "a time-and-materials project with unbilled hours",
+              "when": "the PM opens the billing review",
+              "then": "unbilled hours are listed by person"
+            },
+            {
+              "given": "an unbilled hours entry",
+              "when": "the PM flags it as not billable without a reason",
+              "then": "the flag is rejected until a reason is entered"
+            },
+            {
+              "given": "flagged hours with reasons",
+              "when": "finance prepares the invoice",
+              "then": "finance sees which hours were flagged and why"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-08",
+        "title": "Work-in-progress report with Excel export",
+        "asA": "finance team member",
+        "iWant": "a work-in-progress report of unbilled revenue by project that I can export to Excel",
+        "soThat": "my team can work with it in Excel",
+        "acceptanceCriteria": [
+          {
+            "given": "projects with unbilled revenue",
+            "when": "finance opens the WIP report",
+            "then": "unbilled revenue is shown per project"
+          },
+          {
+            "given": "the WIP report on screen",
+            "when": "finance exports it",
+            "then": "an Excel file with the same rows and totals is downloaded"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "Finance asked for it as a key report; the Excel export itself was stated as mandatory.",
+        "requirementIds": [
+          "FR-08",
+          "NFR-04"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S023"
+          ],
+          "quote": "Work in progress, so unbilled revenue by project … And everything has to export to Excel. My team lives in Excel."
+        },
+        "blockedByQuestionIds": [
+          "Q-06"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S023"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Work-in-progress report with Excel export",
+          "asA": "finance team member",
+          "iWant": "a work-in-progress report of unbilled revenue by project that I can export to Excel",
+          "soThat": "my team can work with it in Excel",
+          "acceptanceCriteria": [
+            {
+              "given": "projects with unbilled revenue",
+              "when": "finance opens the WIP report",
+              "then": "unbilled revenue is shown per project"
+            },
+            {
+              "given": "the WIP report on screen",
+              "when": "finance exports it",
+              "then": "an Excel file with the same rows and totals is downloaded"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-09",
+        "title": "Invoice aging report with Excel export",
+        "asA": "finance team member",
+        "iWant": "an aging view of what has been invoiced but not paid, exportable to Excel",
+        "soThat": "my team can follow up on unpaid invoices in Excel",
+        "acceptanceCriteria": [
+          {
+            "given": "invoices that are issued and unpaid",
+            "when": "finance opens the aging view",
+            "then": "each unpaid invoice is shown with its age"
+          },
+          {
+            "given": "an invoice that has been paid",
+            "when": "finance opens the aging view",
+            "then": "it is not listed"
+          },
+          {
+            "given": "the aging view on screen",
+            "when": "finance exports it",
+            "then": "an Excel file with the same data is downloaded"
+          }
+        ],
+        "priority": "should",
+        "priorityRationale": "Finance asked for it alongside WIP as a key report, without calling it a blocker.",
+        "requirementIds": [
+          "FR-09",
+          "NFR-04"
+        ],
+        "investConcerns": [],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S023"
+          ],
+          "quote": "an aging view of what's been invoiced but not paid. And everything has to export to Excel."
+        },
+        "blockedByQuestionIds": [
+          "Q-06"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S023"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Invoice aging report with Excel export",
+          "asA": "finance team member",
+          "iWant": "an aging view of what has been invoiced but not paid, exportable to Excel",
+          "soThat": "my team can follow up on unpaid invoices in Excel",
+          "acceptanceCriteria": [
+            {
+              "given": "invoices that are issued and unpaid",
+              "when": "finance opens the aging view",
+              "then": "each unpaid invoice is shown with its age"
+            },
+            {
+              "given": "an invoice that has been paid",
+              "when": "finance opens the aging view",
+              "then": "it is not listed"
+            },
+            {
+              "given": "the aging view on screen",
+              "when": "finance exports it",
+              "then": "an Excel file with the same data is downloaded"
+            }
+          ],
+          "priority": "should"
+        }
+      },
+      {
+        "id": "US-10",
+        "title": "Partner top ten aging view",
+        "asA": "partner",
+        "iWant": "an aging view of at least the top ten unpaid items",
+        "soThat": "I can see the largest outstanding receivables at a glance",
+        "acceptanceCriteria": [
+          {
+            "given": "unpaid invoiced amounts across projects",
+            "when": "a partner opens the aging view",
+            "then": "at least the top ten items are shown, ranked by [ranking basis TBD]"
+          },
+          {
+            "given": "fewer than ten unpaid items",
+            "when": "a partner opens the view",
+            "then": "all unpaid items are shown"
+          }
+        ],
+        "priority": "could",
+        "priorityRationale": "Raised briefly by Dana as a partner wish ('at least the top ten') with no detail.",
+        "requirementIds": [
+          "FR-10"
+        ],
+        "investConcerns": [
+          "unclear_value"
+        ],
+        "splitSuggestion": "",
+        "source": {
+          "segmentIds": [
+            "S024"
+          ],
+          "quote": "The partners want the aging view too, at least the top ten."
+        },
+        "blockedByQuestionIds": [
+          "Q-03",
+          "Q-06"
+        ],
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S024"
+          ]
+        },
+        "status": "pending",
+        "original": {
+          "title": "Partner top ten aging view",
+          "asA": "partner",
+          "iWant": "an aging view of at least the top ten unpaid items",
+          "soThat": "I can see the largest outstanding receivables at a glance",
+          "acceptanceCriteria": [
+            {
+              "given": "unpaid invoiced amounts across projects",
+              "when": "a partner opens the aging view",
+              "then": "at least the top ten items are shown, ranked by [ranking basis TBD]"
+            },
+            {
+              "given": "fewer than ten unpaid items",
+              "when": "a partner opens the view",
+              "then": "all unpaid items are shown"
+            }
+          ],
+          "priority": "could"
+        }
+      }
+    ],
+    "openQuestions": [
+      {
+        "id": "Q-01",
+        "question": "Is there a dollar threshold below which PMs can move budget between phases without finance approval, and if so, what is it? Finance has not accepted the ten thousand dollar example and wants to consult the auditors first.",
+        "askWho": "Renee Batista (finance), after consulting the auditors",
+        "whyItMatters": "The routing rule for phase transfers cannot be specified or tested without a threshold, or a decision that there is none.",
+        "relatedStoryIds": [
+          "US-04"
+        ],
+        "source": {
+          "segmentIds": [
+            "S011",
+            "S012",
+            "S013"
+          ],
+          "quote": "PMs can move budget between phases up to a limit, say ten thousand dollars, without finance approval … I'm not comfortable with a dollar limit yet. I'd need to talk to our auditors."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S011",
+            "S012"
+          ]
+        }
+      },
+      {
+        "id": "Q-02",
+        "question": "What triggers the percent complete lock: the 25th of the month or the moment the invoice is issued? How is a billing period defined, and can anyone (for example finance) unlock a period to correct an error?",
+        "askWho": "Renee Batista (finance)",
+        "whyItMatters": "Lock timing and override rules decide when edits are blocked and who can still change values. Getting it wrong either blocks needed corrections or allows changes after invoicing.",
+        "relatedStoryIds": [
+          "US-02"
+        ],
+        "source": {
+          "segmentIds": [
+            "S006"
+          ],
+          "quote": "as long as it's locked after the 25th. Once we invoice, the percent can't change for that period."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S006"
+          ]
+        }
+      },
+      {
+        "id": "Q-03",
+        "question": "What ranks the partners' 'top ten' aging items (amount outstanding, days outstanding, client or project), and should the partner view also export to Excel?",
+        "askWho": "Dana Whitfield / the partners",
+        "whyItMatters": "The partner aging view cannot be built or accepted without knowing how items are ranked.",
+        "relatedStoryIds": [
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S024"
+          ],
+          "quote": "The partners want the aging view too, at least the top ten."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S024"
+          ]
+        }
+      },
+      {
+        "id": "Q-04",
+        "question": "What form should finance's 'visibility' of phase transfers take: a notification, a report or log, or the ability to block or approve?",
+        "askWho": "Renee Batista (finance)",
+        "whyItMatters": "'Visibility at minimum' is not testable. The finance acceptance criterion for transfers depends on it.",
+        "relatedStoryIds": [
+          "US-04"
+        ],
+        "source": {
+          "segmentIds": [
+            "S010"
+          ],
+          "quote": "Even that affects revenue recognition. I'd want visibility at minimum."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S010"
+          ]
+        }
+      },
+      {
+        "id": "Q-05",
+        "question": "Which principal can see a project's dollars and billing data: only the principal in charge of that project, or any principal?",
+        "askWho": "Renee Batista (finance)",
+        "whyItMatters": "Access control rules for confidential rates and dollars cannot be finalized while 'the principal' is ambiguous.",
+        "relatedStoryIds": [
+          "US-06"
+        ],
+        "source": {
+          "segmentIds": [
+            "S018"
+          ],
+          "quote": "Dollars and billing only for the PM of that project, the principal, and finance."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S018"
+          ]
+        }
+      },
+      {
+        "id": "Q-06",
+        "question": "Where will Waypoint get unbilled hours by person, unbilled revenue (WIP) and invoice and payment status? The stated CSV export covers only job cost by project and phase.",
+        "askWho": "Renee Batista (finance) and Tom (integration)",
+        "whyItMatters": "The T&M review, WIP report and aging views have no confirmed data source. The integration scope may need to grow beyond the nightly job cost CSV.",
+        "relatedStoryIds": [
+          "US-07",
+          "US-08",
+          "US-09",
+          "US-10"
+        ],
+        "source": {
+          "segmentIds": [
+            "S014",
+            "S021",
+            "S023"
+          ],
+          "quote": "Job cost by project and phase, hours and dollars. … If Waypoint could show the unbilled hours by person … an aging view of what's been invoiced but not paid"
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S014",
+            "S021",
+            "S023"
+          ]
+        }
+      },
+      {
+        "id": "Q-07",
+        "question": "What happens to hours a PM flags as not billable: does finance act on them manually in the accounting system, or must the flags flow back to accounting? Who resolves disagreements?",
+        "askWho": "Renee Batista (finance)",
+        "whyItMatters": "The end of the flagging workflow, and any data going back to accounting, is undefined. That affects scope and acceptance criteria.",
+        "relatedStoryIds": [
+          "US-07"
+        ],
+        "source": {
+          "segmentIds": [
+            "S021"
+          ],
+          "quote": "let them flag anything that shouldn't be billed, with a reason, that would save a lot of back and forth."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S021"
+          ]
+        }
+      },
+      {
+        "id": "Q-08",
+        "question": "During the pilot, does percent complete entered in Waypoint count as the official submission to finance, or must pilot PMs keep emailing it?",
+        "askWho": "Renee Batista (finance) and Dana Whitfield",
+        "whyItMatters": "The pilot rule keeps official numbers in accounting. It is unclear whether pilot PMs submit twice or whether finance relies on Waypoint entries.",
+        "relatedStoryIds": [
+          "US-01"
+        ],
+        "source": {
+          "segmentIds": [
+            "S028"
+          ],
+          "quote": "A pilot is fine, as long as the official numbers stay in accounting until the full go-live."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S028"
+          ]
+        }
+      },
+      {
+        "id": "Q-09",
+        "question": "What is the committed full go-live date, and which capabilities must be live before July 1 versus in the March pilot?",
+        "askWho": "Dana Whitfield and Alex Moreno",
+        "whyItMatters": "Finance wants budget tracking live before the fiscal year starts. Release planning and pilot scope are undefined.",
+        "relatedStoryIds": [],
+        "source": {
+          "segmentIds": [
+            "S026",
+            "S027"
+          ],
+          "quote": "so I'd love it live before July. … I'd been thinking a pilot with three PMs in March."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S026",
+            "S027"
+          ]
+        }
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "C-01",
+        "topic": "Who approves budget changes or re-baselines",
+        "statements": [
+          {
+            "speaker": "Alex Moreno",
+            "segmentId": "S007",
+            "quote": "the idea was that the PM proposes a re-baseline and the principal in charge approves it.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S008",
+            "quote": "Budget changes have to be approved by finance.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S008",
+            "quote": "A principal can't approve a fee change on their own.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Does finance approval replace the principal-in-charge approval agreed in the first session, or is it added to it? Is the principal still part of the approval chain for budget changes?",
+        "relatedStoryIds": [
+          "US-03",
+          "US-04"
+        ]
+      },
+      {
+        "id": "C-02",
+        "topic": "Whether budget transfers between phases within the same fee need finance approval",
+        "statements": [
+          {
+            "speaker": "Dana Whitfield",
+            "segmentId": "S009",
+            "quote": "But moving hours between phases inside the same fee is a project management decision.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S010",
+            "quote": "Even that affects revenue recognition.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S012",
+            "quote": "I'm not comfortable with a dollar limit yet.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "Who approves budget transfers between phases (the PM, the principal or finance), and does finance only need visibility?",
+        "relatedStoryIds": [
+          "US-04"
+        ]
+      },
+      {
+        "id": "C-03",
+        "topic": "Hard 25th deadline and lock versus PMs who miss the deadline today",
+        "statements": [
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S004",
+            "quote": "Today they email it to my team, or they don't, and we chase them.",
+            "status": "verified"
+          },
+          {
+            "speaker": "Renee Batista",
+            "segmentId": "S006",
+            "quote": "as long as it's locked after the 25th.",
+            "status": "verified"
+          }
+        ],
+        "questionToResolve": "If a PM has not entered percent complete by the 25th, what happens? Is late entry allowed (by whom, until when), or is the period invoiced without it?",
+        "relatedStoryIds": [
+          "US-01",
+          "US-02"
+        ]
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "A-01",
+        "assumption": "A nightly CSV export of job cost to a shared folder can be set up and run reliably, and Waypoint can read that folder.",
+        "riskIfWrong": "Waypoint would have no actuals. The integration approach, already changed once because the API was missing, would need rework.",
+        "validateWith": "Renee Batista (finance) and Tom (integration)",
+        "relatedStoryIds": [
+          "US-05"
+        ],
+        "source": {
+          "segmentIds": [
+            "S014",
+            "S015"
+          ],
+          "quote": "What we can do is a nightly CSV export to a shared folder. … Tom assumed there was an API, so that changes the integration approach."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S014",
+            "S015"
+          ]
+        }
+      },
+      {
+        "id": "A-02",
+        "assumption": "Upgrading the accounting system license tier to get an API is ruled out, so the CSV route is final.",
+        "riskIfWrong": "If the upgrade is approved later, CSV import work may be thrown away or redesigned.",
+        "validateWith": "Renee Batista (finance)",
+        "relatedStoryIds": [
+          "US-05"
+        ],
+        "source": {
+          "segmentIds": [
+            "S016"
+          ],
+          "quote": "Upgrading the tier is expensive."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S016"
+          ]
+        }
+      },
+      {
+        "id": "A-03",
+        "assumption": "PMs regularly look at the phase dashboard, so they will enter percent complete there on time.",
+        "riskIfWrong": "Adoption stays low and finance keeps chasing PMs, so the expected benefit of US-01 is not realized.",
+        "validateWith": "Dana Whitfield / pilot PMs",
+        "relatedStoryIds": [
+          "US-01"
+        ],
+        "source": {
+          "segmentIds": [
+            "S005"
+          ],
+          "quote": "If the PM is already looking at the phase dashboard, they could just enter percent complete there."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S005"
+          ]
+        }
+      },
+      {
+        "id": "A-04",
+        "assumption": "A March pilot with three PMs fits the timeline and still leaves room for full budget tracking go-live before July 1.",
+        "riskIfWrong": "Go-live slips past the fiscal year start, which finance says makes budget tracking messy.",
+        "validateWith": "Dana Whitfield and Alex Moreno",
+        "relatedStoryIds": [],
+        "source": {
+          "segmentIds": [
+            "S026",
+            "S027"
+          ],
+          "quote": "If budget tracking goes live mid-year it's messy … I'd been thinking a pilot with three PMs in March."
+        },
+        "quoteCheck": {
+          "status": "verified",
+          "segmentIds": [
+            "S026",
+            "S027"
+          ]
+        }
+      }
+    ]
+  },
+  "deliveries": []
+}
